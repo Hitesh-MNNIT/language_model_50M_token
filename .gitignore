@@ -1,0 +1,33 @@
+# Claude Code session files
+.claude/
+
+# Credentials - NEVER commit
+.hf_credentials
+.env
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+*.log
+
+# Large artifacts — upload to Google Drive, link in README
+
+/hindi/data/raw/
+/hindi/data/manual/
+/hindi/data/processed/train.txt
+/hindi/data/processed/test.txt
+/hindi/data/processed/val.txt
+/bhojpuri/data/raw/
+/bhojpuri/data/manual/
+/bhojpuri/data/processed/train.txt
+/bhojpuri/data/processed/test.txt
+/bhojpuri/data/processed/val.txt
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.model
+*.vocab
+tokenized_corpus/

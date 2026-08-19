@@ -1,0 +1,114 @@
+{
+  "version": "v5",
+  "n_workers": 15,
+  "manual_target_tokens": 100000000,
+  "auto_target_tokens": 600000000,
+  "max_per_file_bytes": 1500000000,
+  "total_characters": 2257625590,
+  "estimated_tokens": 645035882,
+  "manual_chars": 555622656,
+  "manual_tokens_est": 158749330,
+  "manual_pct": 24.61,
+  "auto_chars": 1702002934,
+  "auto_tokens_est": 486286552,
+  "auto_pct": 75.39,
+  "splits": {
+    "train": 2670356,
+    "val": 27373,
+    "test": 27004
+  },
+  "auto_quotas_MB": {
+    "aryabhatta_maths_hindi.txt": 72.9,
+    "baarat_hindi_pretrain.txt": 97.1,
+    "c4_hi.txt": 277.9,
+    "fineweb2_hi.txt": 198.9,
+    "fineweb_edu_hindi.txt": 277.9,
+    "hindi_discourse.txt": 0.1,
+    "hindi_fineweb2_40b.txt": 277.9,
+    "hindi_instruct.txt": 0.1,
+    "hindi_story_news.txt": 0.1,
+    "hindi_summarization.txt": 50.6,
+    "hindi_text_corpus.txt": 97.1,
+    "iitb_hindi.txt": 57.9,
+    "sangraha_hi.txt": 277.9,
+    "sangraha_unverified_hi.txt": 198.9,
+    "sentiment_hindi.txt": 0.1,
+    "simple_stories_hindi.txt": 97.1,
+    "wikipedia_hi.txt": 117.4
+  },
+  "source_stats": {
+    "sentiment_hindi.txt": {
+      "docs": 851,
+      "chars": 97217
+    },
+    "hindi_discourse.txt": {
+      "docs": 542,
+      "chars": 69672
+    },
+    "hindi_instruct.txt": {
+      "docs": 0,
+      "chars": 0
+    },
+    "hindi_story_news.txt": {
+      "docs": 278,
+      "chars": 32215
+    },
+    "hindi_summarization.txt": {
+      "docs": 51448,
+      "chars": 50610586
+    },
+    "aryabhatta_maths_hindi.txt": {
+      "docs": 90745,
+      "chars": 72919856
+    },
+    "hindi_text_corpus.txt": {
+      "docs": 267356,
+      "chars": 97135032
+    },
+    "baarat_hindi_pretrain.txt": {
+      "docs": 260690,
+      "chars": 97135346
+    },
+    "iitb_hindi.txt": {
+      "docs": 384273,
+      "chars": 57862745
+    },
+    "simple_stories_hindi.txt": {
+      "docs": 62848,
+      "chars": 97134999
+    },
+    "wikipedia_hi.txt": {
+      "docs": 291263,
+      "chars": 117396529
+    },
+    "fineweb_edu_hindi.txt": {
+      "docs": 56785,
+      "chars": 277902730
+    },
+    "sangraha_hi.txt": {
+      "docs": 127806,
+      "chars": 277902675
+    },
+    "hindi_fineweb2_40b.txt": {
+      "docs": 107994,
+      "chars": 277902263
+    },
+    "c4_hi.txt": {
+      "docs": 97430,
+      "chars": 277901069
+    }
+  },
+  "filtered": {
+    "too_short": 1734601,
+    "not_hindi": 56925,
+    "repetitive": 181,
+    "duplicate": 374369
+  },
+  "output_sizes": {
+    "train_gb": 5.57,
+    "val_mb": 56.4,
+    "test_mb": 56.8
+  },
+  "total_documents": 2724733,
+  "avg_doc_length_chars": 829
+}

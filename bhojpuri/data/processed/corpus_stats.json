@@ -1,0 +1,948 @@
+{
+  "total_raw_docs": 3793157,
+  "skipped_short": 109584,
+  "skipped_wrong_script": 139305,
+  "skipped_top_word": 40,
+  "skipped_duplicate": 121869,
+  "total_unique_docs": 3422359,
+  "train_docs": 3378426,
+  "val_docs": 34455,
+  "test_docs": 34493,
+  "total_chars": 1708527446,
+  "train_chars": 1672899595,
+  "val_chars": 16029411,
+  "test_chars": 16299836,
+  "estimated_tokens_3_5cpt": 488150698,
+  "seed": 42,
+  "per_file_stats": {
+    "bhojpuri_alpaca_satyamdev.txt": {
+      "raw_docs": 93707,
+      "kept_docs": 90533,
+      "split_strategy": "paragraph"
+    },
+    "bhojpuri_corpus_satyam.txt": {
+      "raw_docs": 358578,
+      "kept_docs": 312461,
+      "split_strategy": "line"
+    },
+    "bhojpuri_karya.txt": {
+      "raw_docs": 2249,
+      "kept_docs": 94,
+      "split_strategy": "paragraph"
+    },
+    "bhojpuri_saillab.txt": {
+      "raw_docs": 181065,
+      "kept_docs": 41571,
+      "split_strategy": "paragraph"
+    },
+    "bhojpuri_translation.txt": {
+      "raw_docs": 21770,
+      "kept_docs": 814,
+      "split_strategy": "paragraph"
+    },
+    "bhojpuri_xnli.txt": {
+      "raw_docs": 9923,
+      "kept_docs": 5955,
+      "split_strategy": "paragraph"
+    },
+    "fineweb2_bho.txt": {
+      "raw_docs": 18467,
+      "kept_docs": 14086,
+      "split_strategy": "line"
+    },
+    "glot500_bih_deva.txt": {
+      "raw_docs": 29161,
+      "kept_docs": 17633,
+      "split_strategy": "paragraph"
+    },
+    "hplt2_bho.txt": {
+      "raw_docs": 494,
+      "kept_docs": 416,
+      "split_strategy": "paragraph"
+    },
+    "kumarmanish_bho.txt": {
+      "raw_docs": 9230,
+      "kept_docs": 600,
+      "split_strategy": "line"
+    },
+    "madlad_bho.txt": {
+      "raw_docs": 17736,
+      "kept_docs": 13614,
+      "split_strategy": "line"
+    },
+    "madlad_bho_clean.txt": {
+      "raw_docs": 4121,
+      "kept_docs": 0,
+      "split_strategy": "line"
+    },
+    "wikipedia_bh.txt": {
+      "raw_docs": 45042,
+      "kept_docs": 10907,
+      "split_strategy": "paragraph"
+    },
+    "bhltr_monolingual.txt": {
+      "raw_docs": 45101,
+      "kept_docs": 4468,
+      "split_strategy": "paragraph"
+    },
+    "bhojpurisangam_00001__E0_A4_95_E0_A5_8B_E0_A4_B0_E0_A5_8B_E0_A4_A8_E0_A4_BE-_E0_A4_AA_E0_A4_B0-_E0_A4_dfbad2cb.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00002__E0_A4_95_E0_A5_8C_E0_A4_B6_E0_A4_BE_E0_A4_82_E0_A4_AC_E0_A5_80-_E0_A4_AE_E0_A5__2a312624.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00003__E0_A4_AD_E0_A5_8B_E0_A4_9C_E0_A4_AA_E0_A5_81_E0_A4_B0_E0_A5_80-_E0_A4_97_E0_A4__ad0ed8ec.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00004__E0_A4_AE_E0_A4_BE_E0_A4_AB_E0_A4_BF_E0_A4_AF_E0_A4_BE-_E0_A4_85_E0_A4_A4_E0_A5__af4b786a.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00005__e0_a4_95_e0_a5_8b_e0_a4_b0_e0_a5_8b_e0_a4_a8_e0_a4_be-_e0_a4_aa_e0_a4_b0-_e0_a4_bfffce97.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00006__e0_a4_95_e0_a5_8c_e0_a4_b6_e0_a4_be_e0_a4_82_e0_a4_ac_e0_a5_80-_e0_a4_ae_e0_a5__bde0713e.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00007__e0_a4_ad_e0_a5_8b_e0_a4_9c_e0_a4_aa_e0_a5_81_e0_a4_b0_e0_a5_80-_e0_a4_97_e0_a4__4cf64ca7.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00008__e0_a4_ae_e0_a4_be_e0_a4_ab_e0_a4_bf_e0_a4_af_e0_a4_be-_e0_a4_85_e0_a4_a4_e0_a5__1531ec8d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00009_102-meritorious-students-will-receive-scholarships-worth-one-lakh-rupees_8b152cd7.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00010_21-year-old-ayush-stuns-the-world-champion-advances-to-the-second-round-after-be_71f545b1.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00011_61-hospitals-suspended-648-hospitals-de-empanelled_977e39d0.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00012_67-of-sir-forms-in-delhi-digitized-a-variation-of-over-19-observed-in-district-w_b48682db.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00013_9-april-_E0_A4_A4_E0_A4_95-_E0_A4_B9_E0_A5_8B-_E0_A4_B8_E0_A4_95_E0_A4_A4_E0_A5__a7beae7d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00014_9-april-_e0_a4_a4_e0_a4_95-_e0_a4_b9_e0_a5_8b-_e0_a4_b8_e0_a4_95_e0_a4_a4_e0_a5__2874075a.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00015_a-do-or-die-match-for-india-a-win-against-pakistan-is-essential-find-out-when-an_90f6a1a4.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00016_a-strong-rain-system-is-active-in-madhya-pradesh-with-heavy-rainfall-expected-ov_46a5f0ed.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00017_a-unique-celebration-of-the-love-for-birds-in-chhattisgarh-211-species-identifie_c51776ec.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00018_ali-fazal-heaped-praise-on-sunny-deol-saying-he-has-a-very-big-heart_a8cba64d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00019_approval-of-_e2_82_b9114365-crore-for-the-implementation-of-the-chief-ministers-_939177ee.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00020_award-ceremony-held-at-nagar-panchayat-nagri-on-independence-day_8fcf2ea5.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00021_behari-lal-engineering-ipo-listing-on-august-19-investors-bid-118-times-the-issu_f24c1102.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00022_bihar-government-tabled-a-major-budget-proposal-on-the-first-day-of-the-monsoon-_68c6fcdb.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00023_bjps-major-strategic-move-ahead-of-up-and-punjab-elections-vinod-tawde-and-satis_7f6f8af0.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00024_building-bylaws-in-up-to-be-revised-public-amenities-allowed-in-green-belts-and-_5d847476.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00025_buzz-grows-around-rumors-of-kavya-maran-and-anirudh-ravichanders-wedding-get-the_a035b955.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00026_campaign-for-two-hours-every-evening-cm-samrat-chaudharys-strategy-for-the-banki_6d8e7cd6.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00027_car-washing-service-to-launch-at-bilaspur-railway-station-a-new-facility-for-pas_c50389be.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00028_chief-minister-dr-yadav-reached-the-swing-festival-on-the-request-of-the-sisters_e408d32e.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00029_chief-minister-yogi-adityanath-inspects-the-under-construction-corridor_7bd89a55.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00030_chief-minister-yogi-adityanath-issues-strict-directives-after-hearing-a-womans-g_9d6b5687.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00031_chief-secretary-vikassheel-gave-instructions-for-better-implementation-of-road-s_adb30f0e.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00032_cm-launches-chief-minister-prd-cashless-medical-scheme-by-distributing-cashless-_a7c9e7de.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00033_cm-yogi-advises-resolving-domestic-disputes-within-the-family-and-avoiding-outsi_be93337c.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00034_complete-lpg-e-kyc-by-august-23-or-you-will-receive-neither-the-cylinder-nor-the_7506ec89.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00035_complete-the-recruitment-process-of-experts-soon-deputy-chief-minister-shukla_c7f2a946.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00036_concerns-rise-in-bhagalpur-over-covid-resurgence-elderly-person-tests-positive_5ba8d1ab.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00037_condoms-were-thrown-at-me-trainee-ips-officer-makes-sensational-allegation-fir-r_3dac7723.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00038_cricketers-dominance-in-national-sports-awards-ends-17-athletes-to-get-arjuna-aw_0535fb60.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00039_crisis-over-jssc-cgl-appointments-in-jharkhand-9-exams-linked-to-tdpl-may-also-b_3ccf8f12.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00040_dates-finalized-for-agricultural-machinery-e-lottery-farmer-selection-in-up-to-t_11a8730f.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00041_datia-by-election-bjp-deploys-stalwarts-to-shakti-kendras-key-responsibilities-e_4e19f5cd.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00042_dgp-shares-dinner-with-police-personnel-issues-strict-directives-regarding-crime_a62dc903.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00043_directives-to-resume-registrations-excluding-nh-affected-land-minister-lakhan-la_b2490810.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00044_divisional-president-gaurav-seth-calls-on-state-backward-classes-commission-chai_a9d70e8b.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00045_eastern-districts-of-madhya-pradesh-are-facing-drought-like-conditions-with-a-16_56df16ea.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00046_efforts-to-resolve-teesta-dispute-intensify-bangladesh-urges-india-to-consider-i_d80eb5b8.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00047_electric-bus-service-to-hit-kotas-roads-100-pm-e-buses-to-operate-across-20-rout_0eb0e8d2.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00048_empower-students-with-practical-values-of-social-justice-and-harmony_64336ce3.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00049_ensuring-no-legitimate-payments-remain-pending-action-to-be-taken-against-irregu_2af5543c.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00050_entrepreneurs-setting-up-factories-must-now-pay-a-prescribed-registration-fee-ru_6ea5c670.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00051_fake-trading-app-call-center-busted-in-sehore_66ee2499.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00052_fathers-brutality-shakes-raipur-minor-daughter-raped-newborn-sold-after-delivery_5b4c3bad.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00053_five-police-stations-and-the-superintendent-of-polices-office-receive-iso-certif_58e14635.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00054_funds-allocated-based-on-district-requirements-approximately-38000-dependent-fam_a89b8873.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00055_gadar-2-actress-simrat-kaur-sheds-her-traditional-image-flaunting-a-glamorous-lo_d7ee7477.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00056_gang-stealing-cables-from-mobile-towers-exposed-7-accused-arrested-in-balod_be1fddd2.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00057_gumla-police-deals-a-major-blow-to-the-jjmp-network-four-arrested-including-a-su_fad95cd8.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00058_how-did-black-widow-become-a-superhero-without-superpowers-natasha-romanoffs-sto_303fa9f1.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00059_hydrogen-aircraft-engine-successful-test-on-100-hydrogen-could-transform-aviatio_8b174568.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00060_if-he-stays-at-the-crease-for-90-overs-vaibhav-could-even-score-a-triple-century_9d1ca508.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00061_in-charge-secretary-mr-rajesh-singh-rana-inaugurated-skills-training-at-the-live_ecdcb388.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00062_inauguration-of-the-kailaras-sabalgarh-virpur-rail-section-extension-of-the-memu_a8b4562d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00063_india-is-not-against-ai-but-the-government-has-launched-the-creative-india-missi_85ae2836.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00064_indias-underwater-plan-set-to-raise-chinas-concerns-india-to-acquire-6-submarine_6775fdf6.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00065_indore-administration-cracks-down-on-adulteration-1750-liters-of-ghee-seized-18-_7bdd65ea.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00066_instructions-to-advance-education-health-employment-and-infrastructure-developme_78f4dd32.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00067_instructions-to-provide-new-opportunities-for-talent-and-leadership-by-connectin_12519b6f.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00068_madhya-pradesh-establishes-a-strong-identity-in-industry-and-investment-cm-mohan_5a1f6197.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00069_major-administrative-reshuffle-by-the-bhajanlal-government-prior-to-local-electi_1c0c0e2d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00070_major-announcement-by-samrat-choudhary-bihars-mineral-reserves-to-yield-_e2_82_b_74ca64c6.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00071_major-bank-fraud-case-in-raipur-deputy-manager-liquidates-customers-fd-and-sipho_2bd2ea1d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00072_major-benefit-under-the-pm-surya-ghar-yojana-subsidy-of-up-to-_e2_82_b998000-on-_7737e287.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00073_major-decision-by-yeida-500-acre-medical-hub-and-480-acre-university-township-pl_aa2611d6.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00074_major-focus-on-employment-in-up-ahead-of-assembly-elections-directives-issued-to_1b34484c.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00075_major-maritime-incident-in-hormuz-panic-ensues-after-blasts-hit-two-ships-laden-_87b5c4cd.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00076_major-responsibility-for-shatruhan-singh-sahu-appointed-as-a-co-opted-member-of-_d5ccc8b5.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00077_major-revelation-by-up-ats-zafar-was-setting-up-a-terror-module-in-meerut-accuse_3a35db52.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00078_major-revelation-within-pakistan-regarding-the-spread-of-terror-in-kashmir-lashk_bc142ee0.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00079_major-update-from-bseb-registration-open-until-august-22-for-students-who-missed_50370cbb.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00080_marriage-of-underage-couple-averted-in-korba-police-and-administration-intervene_06bc5367.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00081_measures-underway-to-curb-fraud-in-pm-kisan-kisan-id-to-serve-as-the-new-identif_653885bc.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00082_minister-kushwaha-attended-the-annual-meeting-of-icar-in-new-delhi_af1c57ab.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00083_mp-bhojraj-nag-visited-shiva-pilgrimage-sites-in-sihawa-nagari-and-performed-rit_03c152e0.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00084_mrunal-and-humas-pooja-meri-jaan-to-release-on-zee5-after-4-years_b921b9fc.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00085_mukesh-khanna-slams-shah-rukh-ajay-and-tiger-over-pan-masala-advertisements_e0795a67.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00086_nearly-100000-fingerling-fish-seeds-were-distributed-to-50-beneficiaries-in-45-v_b3453d5d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00087_new-twist-in-the-twisha-sharma-case-conflict-escalated-despite-counseling-giriba_785a5f52.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00088_newlywed-disappears-from-home-after-the-wedding-night-accused-of-running-off-wit_2a5c2287.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00089_notices-issued-to-27000-individuals-including-sita-sahu-failure-to-respond-by-au_5d6b8a15.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00090_on-independence-day-the-jai-garhiya-baba-dal-spread-the-magic-of-chhattisgarhi-f_d0b27f5d.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00091_opposition-to-the-government-is-fine-in-journalism-but-it-should-not-be-oppositi_87f9cb76.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00092_pac-personnel-entered-the-river-to-save-a-life-the-flood-relief-team-successfull_c4ef0e47.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00093_pant-makes-history-in-test-cricket-reaching-the-100-six-mark-in-his-51st-match-b_7c0cdab4.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00094_prayagraj-prayagraj-reels-under-73-4-mm-of-rainfall-train-operations-disrupted-d_90cc8771.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00095_precise-attendance-tracking-for-field-staff-too-preparations-underway-for-aadhaa_d82a4198.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00096_preparations-to-promote-investment-and-business-in-madhya-pradesh-a-workshop-on-_6fdf8c76.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00097_presence-of-suspicious-women-at-shiv-mahapuran-katha-causes-a-stir-police-detain_855828dc.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00098_president-honors-heroes-of-anti-naxal-operations-in-abujhmad-boosting-the-morale_076ad146.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00099_previous-governments-focused-only-on-their-own-development-they-looted-public-fu_b1415eee.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00100_rajbhar-corners-akhilesh-over-speculation-about-making-azam-khan-the-home-minist_effb9fd1.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00101_ranchi-municipal-corporation-takes-a-strict-stance-on-student-safety-1305-coachi_99d84bc7.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00102_recruitment-process-in-up-to-become-faster-and-more-transparent-annual-recruitme_0e925178.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00103_relief-for-elderly-and-differently-abled-patients-at-pmch-separate-counters-and-_b9df3dad.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00104_rntu-campus-was-awash-in-patriotic-colours-on-independence-day-with-spectacular-_b01fe195.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00105_sampark-gpt-to-resolve-complex-public-grievances-ai-usage-to-increase-in-rajasth_d76f6cde.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00106_samrat-choudhary-launches-vidyarthi-sahyog-portal-student-grievances-to-be-resol_ff4d3314.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00107_schedule-released-for-the-tet-exam-for-1-5-lakh-teachers-in-madhya-pradesh-appli_e8148300.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00108_senior-officials-in-the-ministry-were-given-necessary-instructions-for-improved-_1263b123.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00109_siwan-sp-puran-jha-removed-bharat-soni-takes-charge-major-police-reshuffle-in-bi_f5b4e7e5.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00110_smriti-iranis-new-role-within-the-bjp-is-set-she-has-been-assigned-a-crucial-res_dc1e8b00.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00111_solar-substation-inaugurated-in-gandhi-nagar-offers-better-facilities-with-a-sma_665ee9ed.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00112_sports-talent-in-chhattisgarh-is-finding-a-platform-under-cm-sais-leadership-you_12a91fe4.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00113_strong-kabul-delhi-ties-will-boost-regional-stability-afghan-ambassador-expresse_61edc332.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00114_struggle-continues-despite-cancellation-of-14-exams-students-to-demand-guarantee_932cf9fe.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00115_students-distribute-sweets-following-hemant-sorens-decision-call-cancellation-th_f3a91102.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00116_supreme-court-clarifies-stance-on-death-penalty-petition-seeking-alternative-to-_372e34bf.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00117_supreme-court-takes-a-firm-stance-on-imran-khans-deteriorating-health-orders-tre_ad5b7f91.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00118_team-india-in-a-tight-spot-after-the-loss-to-england-the-path-ahead-hinges-on-th_b0611d6c.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00119_team-indias-next-mission-zimbabwe-a-three-match-t20-series_a1fade23.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00120_the-campaign-will-run-from-august-18th-to-september-24th-78370-children-in-jashp_2bab4ad7.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00121_the-chief-minister-virtually-addressed-the-balaram-krishi-mahotsav-held-in-guna_cafec297.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00122_the-exemption-will-be-applicable-on-eligible-allotted-properties-under-all-schem_9ccd7668.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00123_thieves-uproot-atm-in-chhattisgarh-but-fail-to-access-the-cash-police-investigat_f03cf431.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00124_three-day-long-weekend-for-rakhi-bumper-bookings-for-farmhouses-and-hill-station_136dbbfa.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00125_tirth-sites-in-the-state-where-saint-ravidas-jis-feet-touched-will-be-upgraded_67236f26.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00126_transfer-list-for-the-chhattisgarh-police-department-released-several-officers-i_3f5703c2.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00127_tree-plantation-is-not-merely-a-campaign-but-a-pledge-for-the-secure-future-of-c_f4b6e2c1.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00128_tripura-dgp-anurag-dhankars-death-body-found-at-police-headquarters-probe-into-s_be90f943.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00129_union-minister-of-state-tokhan-sahu-inaugurated-the-four-day-competition-with-54_2327793b.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00130_vijay-seen-seated-next-to-trisha-at-independence-day-event-dmk-mouthpiece-raises_915fb4ee.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00131_was-the-tiss-convocation-postponed-due-to-fears-of-opposition-against-the-cji-ev_a8f74470.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00132_weather-department-issues-alert-heavy-rain-likely-in-several-districts_ce7de94c.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00133_yogi-adityanath-listens-to-grievances-says-win-medals-through-hard-work-and-the-_ad573184.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00134_yogi-government-submits-proposal-to-designate-seven-wetlands-as-ramsar-sites-tot_69b1c8a8.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00135_youth-at-the-global-skills-park-have-found-an-important-platform-to-share-their-_9a80ca07.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_00136_zaira-wasim-questions-dance-performance-by-young-girls-at-waqf-board-event_08974876.txt": {
+      "raw_docs": 1,
+      "kept_docs": 1,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_all.txt": {
+      "raw_docs": 136,
+      "kept_docs": 0,
+      "split_strategy": "line"
+    },
+    "bhojpurisangam_urls.txt": {
+      "raw_docs": 1,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "fossdot_bhojpuri_raw.txt": {
+      "raw_docs": 182,
+      "kept_docs": 118,
+      "split_strategy": "line"
+    },
+    "manual_bhojpuri.txt": {
+      "raw_docs": 1115,
+      "kept_docs": 824,
+      "split_strategy": "line"
+    },
+    "manual_bhojpuri_ankur.txt": {
+      "raw_docs": 15191,
+      "kept_docs": 1250,
+      "split_strategy": "paragraph"
+    },
+    "manual_bhojpuri_behavioral.txt": {
+      "raw_docs": 67180,
+      "kept_docs": 63002,
+      "split_strategy": "paragraph"
+    },
+    "manual_bhojpuri_extra.txt": {
+      "raw_docs": 1524,
+      "kept_docs": 622,
+      "split_strategy": "paragraph"
+    },
+    "manual_bhojpuri_rural_women.txt": {
+      "raw_docs": 76604,
+      "kept_docs": 73485,
+      "split_strategy": "paragraph"
+    },
+    "manual_bhojpuri_social.txt": {
+      "raw_docs": 9861,
+      "kept_docs": 7543,
+      "split_strategy": "paragraph"
+    },
+    "scraped_amiruddaula.txt": {
+      "raw_docs": 519,
+      "kept_docs": 59,
+      "split_strategy": "paragraph"
+    },
+    "scraped_anjoria.txt": {
+      "raw_docs": 731,
+      "kept_docs": 536,
+      "split_strategy": "line"
+    },
+    "scraped_anjoria_full.txt": {
+      "raw_docs": 13902,
+      "kept_docs": 9894,
+      "split_strategy": "line"
+    },
+    "scraped_anjoria_sansmarana.txt": {
+      "raw_docs": 63,
+      "kept_docs": 0,
+      "split_strategy": "line"
+    },
+    "scraped_anjoria_sansmarana_2.txt": {
+      "raw_docs": 0,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "scraped_archive_343144.txt": {
+      "raw_docs": 5026,
+      "kept_docs": 4456,
+      "split_strategy": "line"
+    },
+    "scraped_archive_481880.txt": {
+      "raw_docs": 2,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "scraped_bhojpurilive.txt": {
+      "raw_docs": 0,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "scraped_bhojpuritimesdaily.txt": {
+      "raw_docs": 0,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "scraped_bihar_digirepo.txt": {
+      "raw_docs": 2089,
+      "kept_docs": 2052,
+      "split_strategy": "line"
+    },
+    "scraped_bstbpc.txt": {
+      "raw_docs": 22,
+      "kept_docs": 22,
+      "split_strategy": "paragraph"
+    },
+    "scraped_btd.txt": {
+      "raw_docs": 21405,
+      "kept_docs": 17445,
+      "split_strategy": "paragraph"
+    },
+    "scraped_cinebhojpuria.txt": {
+      "raw_docs": 0,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "scraped_epustakalay_bhojpuri_bhasa.txt": {
+      "raw_docs": 9865,
+      "kept_docs": 4791,
+      "split_strategy": "line"
+    },
+    "scraped_hindwidictionary.txt": {
+      "raw_docs": 18042,
+      "kept_docs": 13683,
+      "split_strategy": "paragraph"
+    },
+    "scraped_jogira.txt": {
+      "raw_docs": 0,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "scraped_jogira_dictionary.txt": {
+      "raw_docs": 24534,
+      "kept_docs": 21044,
+      "split_strategy": "line"
+    },
+    "scraped_scert_bhojpuri.txt": {
+      "raw_docs": 1,
+      "kept_docs": 0,
+      "split_strategy": "paragraph"
+    },
+    "scraped_sirijan.txt": {
+      "raw_docs": 11446,
+      "kept_docs": 11410,
+      "split_strategy": "paragraph"
+    },
+    "scraped_wikimedia_bhojpuri.txt": {
+      "raw_docs": 156,
+      "kept_docs": 107,
+      "split_strategy": "paragraph"
+    },
+    "scraped_wikisource_bhojpuri.txt": {
+      "raw_docs": 524,
+      "kept_docs": 473,
+      "split_strategy": "line"
+    },
+    "synth_hindi_to_bhojpuri.txt": {
+      "raw_docs": 2676256,
+      "kept_docs": 2676255,
+      "split_strategy": "line"
+    }
+  },
+  "version": "v5",
+  "total_documents": 3447374,
+  "avg_doc_length_chars": 496,
+  "splits": {
+    "train": 3378426,
+    "val": 34455,
+    "test": 34493
+  },
+  "output_sizes": {
+    "train_gb": 4.196,
+    "val_mb": 40.3,
+    "test_mb": 40.8
+  },
+  "total_characters": 1708527446,
+  "estimated_tokens": 488150698,
+  "manual_chars": 43932048,
+  "manual_tokens_est": 12552013,
+  "manual_pct": 2.57,
+  "raw_chars": 411377722,
+  "raw_tokens_est": 117536492,
+  "raw_pct": 24.08,
+  "synth_chars": 1265222274,
+  "synth_tokens_est": 361492078,
+  "synth_pct": 74.05
+}

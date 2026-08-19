@@ -1,0 +1,3022 @@
+{
+  "generated_at": "2026-08-14",
+  "total_datasets": 180,
+  "hindi_count": 94,
+  "bhojpuri_count": 22,
+  "datasets": [
+    {
+      "id": "ai4bharat/MSMARCO-XI",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tMS MARCO Translations Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nThis dataset contains the MS MARCO dataset translated into various Indic languages. The original MS MARCO dataset is a c",
+      "tags": [
+        "size_categories:10M<n<100M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2506.01615",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Rasa",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tRasa: Towards Building an Expressive Multilingual Text-To-Speech Dataset for Indian Languages\n\t\n\nFunded by: Bhashini, Ministry of Electronics and Information Technology, Government of Indi",
+      "tags": [
+        "task_categories:text-to-speech",
+        "language:as",
+        "language:bn",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ne",
+        "language:ta",
+        "language:pa",
+        "language:te"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicVoices",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tIndicVoices: Towards building an Inclusive Multilingual Speech Dataset for Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tUpdates\n\t\n\n\n[23 December 2025] We now have 11,200 hours of transcribe",
+      "tags": [
+        "license:cc-by-4.0",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/indic-instruct-data-v0.1",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIndic Instruct Data v0.1\n\t\n\nA collection of different instruction datasets spanning English and Hindi languages. The collection consists of:\n\nAnudesh\nwikiHow\nFlan v2 (67k sample subset)\nDolly\n",
+      "tags": [
+        "annotations_creators:found",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "language:en",
+        "language:hi",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/wiki-translate",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/indic_glue",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for \"indic_glue\"\n\t\n\n\n\t\n\t\t\n\t\tDataset Summary\n\t\n\nIndicGLUE is a natural language understanding benchmark for Indian languages. It contains a wide\nvariety of tasks and covers 11 majo",
+      "tags": [
+        "task_categories:text-classification",
+        "task_categories:token-classification",
+        "task_categories:multiple-choice",
+        "task_ids:topic-classification",
+        "task_ids:natural-language-inference",
+        "task_ids:sentiment-analysis",
+        "task_ids:semantic-similarity-scoring",
+        "task_ids:named-entity-recognition",
+        "task_ids:multiple-choice-qa",
+        "annotations_creators:other"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/samanantar",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for Samanantar\n\t\n\n\n\t\n\t\t\n\t\tDataset Summary\n\t\n\nSamanantar is the largest publicly available parallel corpora collection for Indic language: Assamese, Bengali,\nGujarati, Hindi, Kanna",
+      "tags": [
+        "task_categories:text-generation",
+        "task_categories:translation",
+        "annotations_creators:no-annotation",
+        "language_creators:found",
+        "multilinguality:translation",
+        "source_datasets:original",
+        "language:en",
+        "language:as",
+        "language:bn",
+        "language:gu"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicParaphrase",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "This is the paraphrasing dataset released as part of IndicNLG Suite. Each \ninput is paired with up to 5 references. We create this dataset in eleven \nlanguages including as, bn, gu, hi, kn, ml, mr, or",
+      "tags": [
+        "annotations_creators:no-annotation",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "source_datasets:original",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicHeadlineGeneration",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "This is the new headline generation dataset released as part of IndicNLG Suite. Each \ninput document is paired an output title. We create this dataset in eleven \nlanguages including as, bn, gu, hi, kn",
+      "tags": [
+        "annotations_creators:no-annotation",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "source_datasets:original for Hindi, and modified [IndicGLUE](https://indicnlp.ai4bharat.org/indic-glue/) for other languages.",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicSentenceSummarization",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "This is the sentence summarization dataset released as part of IndicNLG Suite. Each \ninput sentence is paired with an output summary. We create this dataset in eleven \nlanguages including as, bn, gu, ",
+      "tags": [
+        "annotations_creators:no-annotation",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "source_datasets:original for Hindi, and modified [IndicGLUE](https://indicnlp.ai4bharat.org/indic-glue/) for other languages.",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicWikiBio",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "This is the WikiBio dataset released as part of IndicNLG Suite. Each \nexample has four fields: id, infobox, serialized infobox and summary. We create this dataset in nine \nlanguages including as, bn, ",
+      "tags": [
+        "annotations_creators:no-annotation",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "source_datasets:none. Originally generated from www.wikimedia.org.",
+        "language:as",
+        "language:bn",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:or"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicQuestionGeneration",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "This is the Question Generation dataset released as part of IndicNLG Suite. Each \nexample has five fields: id, squad_id, answer, context and question. We create this dataset in eleven \nlanguages inclu",
+      "tags": [
+        "annotations_creators:no-annotation",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "source_datasets:we start with the SQuAD question answering dataset repurposed to serve as a question generation dataset. We translate this dataset into different Indic languages.",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Aksharantar",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for Aksharantar\n\t\n\n\n\t\n\t\t\n\t\tDataset Summary\n\t\n\nAksharantar is the largest publicly available transliteration dataset for 20 Indic languages. The corpus has 26M Indic language-Engli",
+      "tags": [
+        "task_categories:text-generation",
+        "language_creators:crowdsourced",
+        "language_creators:expert-generated",
+        "language_creators:machine-generated",
+        "language_creators:found",
+        "language_creators:other",
+        "multilinguality:multilingual",
+        "source_datasets:original",
+        "language:asm",
+        "language:ben"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/indicwav2vec_noa_hf",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicQA",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\\",
+      "tags": [
+        "task_categories:question-answering",
+        "task_ids:closed-domain-qa",
+        "annotations_creators:expert-generated",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "source_datasets:original",
+        "language:pa",
+        "language:ta",
+        "language:te",
+        "language:as"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicCOPA",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\\",
+      "tags": [
+        "task_categories:multiple-choice",
+        "task_ids:multiple-choice-qa",
+        "annotations_creators:expert-generated",
+        "language_creators:expert-generated",
+        "multilinguality:multilingual",
+        "source_datasets:extended|xcopa",
+        "language:as",
+        "language:bn",
+        "language:en",
+        "language:gom"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicXParaphrase",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\\",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicSentiment",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\\",
+      "tags": [
+        "language:as",
+        "language:bn",
+        "language:hi",
+        "language:kn",
+        "language:mr",
+        "language:ml",
+        "language:or",
+        "language:ta",
+        "language:te",
+        "language:ur"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/naamapadam",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\\",
+      "tags": [
+        "task_categories:token-classification",
+        "task_ids:named-entity-recognition",
+        "annotations_creators:machine-generated",
+        "language_creators:machine-generated",
+        "multilinguality:multilingual",
+        "source_datasets:original",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Bhasha-Abhijnaanam",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for Aksharantar\n\t\n\n\n\t\n\t\t\n\t\tDataset Summary\n\t\n\nBhasha-Abhijnaanam is a language identification test set for native-script as well as Romanized text which spans 22 Indic languages.\n",
+      "tags": [
+        "task_categories:text-generation",
+        "language_creators:crowdsourced",
+        "language_creators:expert-generated",
+        "language_creators:machine-generated",
+        "language_creators:found",
+        "language_creators:other",
+        "multilinguality:multilingual",
+        "source_datasets:original",
+        "language:asm",
+        "language:ben"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IN22-Gen",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tIN22-Gen\n\t\n\nIN22 is a newly created comprehensive benchmark for evaluating machine translation performance in multi-domain, n-way parallel contexts across 22 Indic languages. IN22-Gen is a",
+      "tags": [
+        "task_categories:translation",
+        "language_creators:expert-generated",
+        "multilinguality:multilingual",
+        "multilinguality:translation",
+        "language:as",
+        "language:bn",
+        "language:brx",
+        "language:doi",
+        "language:en",
+        "language:gom"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IN22-Conv",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIN22-Conv\n\t\n\nIN-22 is a newly created comprehensive benchmark for evaluating machine translation performance in multi-domain, n-way parallel contexts across 22 Indic languages. IN22-Conv is th",
+      "tags": [
+        "task_categories:translation",
+        "language_creators:expert-generated",
+        "multilinguality:multilingual",
+        "multilinguality:translation",
+        "language:as",
+        "language:bn",
+        "language:brx",
+        "language:doi",
+        "language:en",
+        "language:gom"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicSentiment-Translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for \"indic-sentiment\"\n\t\n\nMore Information needed\n",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicXNLI-Translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIndic-XNLI Translated\n\t\n\nDescription:\nThe Indic-XNLI Translated dataset is a translated version of the XNLI dataset, specifically translated into Indic languages. It is designed for natural la",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicXParaphrase-Translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for \"indic-para\"\n\t\n\nMore Information needed\n",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicCOPA-Translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for \"indic-copa-hi\"\n\t\n\nMore Information needed\n",
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicWikiBio-Translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for \"indic-wikibio-hi\"\n\t\n\nMore Information needed\n",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicHeadlineGeneration-Translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/ai2_arc-hi",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for \"ai2_arc\" translated into Hindi\n\t\n\nThis is Hindi translated version of \"ai2_arc\" using the IndicTrans2 model (Gala et al., 2023).\nWe recommend you to visit the \"ai2_arc\" huggi",
+      "tags": [
+        "task_categories:question-answering",
+        "task_ids:open-domain-qa",
+        "task_ids:multiple-choice-qa",
+        "annotations_creators:found",
+        "language_creators:found",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:hi",
+        "license:cc-by-sa-4.0",
+        "size_categories:1K<n<10K"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicQA-Translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/human-eval",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tAiravata HumanEval Prompts\n\t\n\nThis benchmark contains a set of prompts written by real-users to evaluate LLMs on real-world tasks and test it for different abilities. We collect prompts for 5 ",
+      "tags": [
+        "annotations_creators:expert-generated",
+        "language_creators:expert-generated",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:hi",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/boolq-translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/hellaswag-translated",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/sangraha",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tSangraha\n\t\n\n\n  \n\n\nSangraha is the largest high-quality, cleaned Indic language pretraining data containing 251B tokens summed up over 22 languages, extracted from curated sources, existing mul",
+      "tags": [
+        "task_categories:text-generation",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:en",
+        "language:hi",
+        "language:kn",
+        "language:ks",
+        "language:ml",
+        "language:mr"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/indic-align",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIndicAlign\n\t\n\nA diverse collection of Instruction and Toxic alignment datasets for 14 Indic Languages. The collection comprises of:\n\nIndicAlign - Instruct\nIndic-ShareLlama\nDolly-T\nOpenAssistan",
+      "tags": [
+        "task_categories:text-generation",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:en",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ne"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/INCLUDE",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for INCLUDE\n\t\n\n\n\t\n\t\t\n\t\tDataset Summary\n\t\n\nThis dataset contains all videos in the INCLUDE dataset. As huggingface does not support video uploads at this time, the HF dataset conta",
+      "tags": [
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/FBI",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tFinding Blind Spots in Evaluator LLMs with Interpretable Checklists\n\t\n\nWe present FBI, our novel meta-evaluation framework designed to assess the robustness of evaluator LLMs across diverse ta",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2406.13439",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/wiki-transliterate",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/intel",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tINTEL Dataset\n\t\n\n\n\t\n\t\t\n\t\tOverview\n\t\n\nThe INTEL Dataset is a multilingual training dataset introduced as part of the Cross Lingual Auto Evaluation (CIA) Suite. It is designed to train evaluator",
+      "tags": [
+        "size_categories:1M<n<10M",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2410.13394",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/recon",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tRECON Test Set\n\t\n\n\n\t\n\t\t\n\t\tOverview\n\t\n\nThe RECON Test Set is a meticulously curated, human-annotated multilingual evaluation benchmark introduced as part of the Cross Lingual Auto Evaluation (C",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2410.13394",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/MILU",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tMILU: A Multi-task Indic Language Understanding Benchmark\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nMILU (Multi-task Indic Language Understanding Benchmark) is a comprehensive evaluation dataset ",
+      "tags": [
+        "task_categories:multiple-choice",
+        "task_categories:question-answering",
+        "source_datasets:original",
+        "language:gu",
+        "language:hi",
+        "language:ml",
+        "language:en",
+        "language:mr",
+        "language:ta",
+        "language:or"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Mann-ki-Baat",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:hi",
+        "language:gu",
+        "language:mr",
+        "language:ta",
+        "language:kn",
+        "language:te",
+        "language:ml",
+        "language:pa",
+        "language:or"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/UGCE-Resources",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ta",
+        "language:te",
+        "language:en"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/WordProject",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ta",
+        "language:te",
+        "language:en"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/SeamlessAlign",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:hi",
+        "language:kn",
+        "language:ta",
+        "language:te",
+        "language:ur",
+        "license:cc-by-4.0",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:audio"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/NPTEL",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ta",
+        "language:te"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicVoices-ST",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ne",
+        "language:or"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Spoken-Tutorial",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ne",
+        "language:sa"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Vanipedia",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of ",
+      "tags": [
+        "multilinguality:multilingual",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ne",
+        "language:or"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Pralekha",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tPralekha: Cross-Lingual Document Alignment for Indic Languages\n\t\n\n\n  \n    \n  \n  \n    \n  \n  \n    \n  \n  \n    \n  \n\n\nPralekha is a large-scale parallel document dataset spanning across 11 Indic la",
+      "tags": [
+        "task_categories:translation",
+        "language:bn",
+        "language:en",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:or",
+        "language:pa"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/MANGO",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tMANGO: A Corpus of Human Ratings for Speech\n\t\n\nMANGO (MUSHRA Assessment corpus using Native listeners and Guidelines to understand human Opinions at scale) is the first large-scale dataset des",
+      "tags": [
+        "task_categories:text-to-speech",
+        "annotations_creators:crowd-sourced",
+        "language:hi",
+        "language:ta",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:audio",
+        "modality:tabular"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/FERMAT",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\t🧮📐 Can VLMs Evaluate Handwritten Math? ✏️✨\n\t\n\n🎉 We present FERMAT, a benchmark designed to rigorously test the multimodal reasoning and auto-evaluation capabilities of Vision-Language Models (",
+      "tags": [
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicQA-romanized",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicQA-devanagari",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicMTEval",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIndicMT-Eval\n\t\n\nThis repository contains the code for the paper \"IndicMT Eval: A Dataset to Meta-Evaluate Machine Translation Metrics for Indian Languages\" to appear at ACL 2023\n\n\t\n\t\t\n\t\tConten",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2406.03893",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/indicvoices_r",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tIndicVoices-R: Multilingual, Multi-Speaker Speech Corpus for Indian TTS\n\t\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nIndicVoices-R (IV-R) is the largest multilingual Indian text-to-speech (TTS) data",
+      "tags": [
+        "task_categories:text-to-speech",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ks",
+        "language:ml",
+        "language:mr",
+        "language:ne"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/BPCC",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tBPCC Dataset\n\t\n\n\n\t\n\t\t\n\t\tTraining\n\t\n\nBharat Parallel Corpus Collection (BPCC) is a comprehensive and publicly available parallel corpus that includes both existing and new data for all 22 sched",
+      "tags": [
+        "size_categories:100M<n<1B",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Lahaja",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tLAHAJA: A Robust Multi-accent Benchmark for Evaluating Hindi ASR Systems\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nHindi, one of the most spoken language of India, exhibits a diverse array of acc",
+      "tags": [
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2408.11440"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Svarah",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tSvarah: An Indic Accented English Speech Dataset\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nIndia is the second largest English-speaking country in the world, with a speaker base of roughly 130 mi",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2408.11440",
+        "arxiv:2305.15760"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Shrutilipi",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tShrutilipi\n\t\n\n\n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nShrutilipi is a labelled ASR corpus obtained by mining parallel audio and text pairs at the document scale from All India Radio news bulletins",
+      "tags": [
+        "license:cc-by-4.0",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2408.11440"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Kathbath",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tKathbath\n\t\n\nKathbath is an human-labeled ASR dataset containing 1,684 hours of labelled speech data across 12 Indian languages from 1,218 contributors located in 203 districts in India\n\n\t\n",
+      "tags": [
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2208.11761"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicCorpV2",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tIndicCorp v2 Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tTowards Leaving No Indic Language Behind: Building Monolingual Corpora, Benchmark and Models for Indic Languages\n\t\n\n\nThis repository contains the pretra",
+      "tags": [
+        "size_categories:100M<n<1B",
+        "format:text",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/indicvoices-cleaned",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIndicVoices Cleaned\n\t\n\nIndicVoices Cleaned is a curated repository containing cleaned transcripts derived from the IndicVoices dataset. We start with normalized verbatim text from IndicVoices ",
+      "tags": [
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicMSMARCO",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\t🔍 IndicMSMARCO: Multilingual Information Retrieval Benchmark\n\t\n\nA comprehensive multilingual variant of MS MARCO specifically tailored for Indian languages, featuring carefully selected querie",
+      "tags": [
+        "task_categories:text-retrieval",
+        "task_categories:question-answering",
+        "multilinguality:multilingual",
+        "source_datasets:ms_marco",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Indic-Rag-Suite",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\t🌏 Multilingual Indic RAG Suite\n\t\n\nA comprehensive multilingual question-answering dataset covering 18 Indian languages with 21,439,886 total samples, designed for RAG (Retrieval-Augmented Gene",
+      "tags": [
+        "task_categories:question-answering",
+        "task_categories:text-generation",
+        "multilinguality:multilingual",
+        "language:as",
+        "language:bn",
+        "language:en",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ks"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Rural_Women_Bhojpuri",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\tRural Bhojpuri ASR Dataset\n\t\n\n\n\t\n\t\t\n\t\tDataset Description\n\t\n\nThis dataset is curated to foster the development of inclusive Automatic Speech Recognition (ASR) systems, with a special focus on ",
+      "tags": [
+        "task_categories:automatic-speech-recognition",
+        "language:bho",
+        "language:hi",
+        "license:cc-by-sa-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Indic-Bias",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tFairI Tales: Evaluation of Fairness in Indian Contexts with a Focus on Bias and Stereotypes\n\t\n\nWarning: This dataset includes content that may be considered offensive or upsetting..\nWe present",
+      "tags": [
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2506.23111"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/indicdlp",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\t📄 IndicDLP :\n\t\n\n\n\t\n\t\t\n\t\tA Foundational Dataset for Multi-Lingual and Multi-Domain Document Layout Parsing\n\t\n\nIndicDLP is a large-scale foundational dataset designed to foster research in docum",
+      "tags": [
+        "language:as",
+        "language:bn",
+        "language:en",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:or",
+        "language:pa"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/RiddleBench",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tRiddleBench\n\t\n\n\n  \n    \n  \n\n\nLarge Language Models (LLMs) have demonstrated remarkable capabilities across a wide range of natural language understanding and generation tasks.However, their pr",
+      "tags": [
+        "license:cc",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2510.24932",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Rural_Women_ASR_v2",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\tRural Women ASR Dataset (Hindi & Bhojpuri)\n\t\n\nThe Rural Women ASR Dataset is part of the Recognizing Every Voice initiative, which focuses on building inclusive Automatic Speech Recognition (A",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2506.09653",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicIFEval",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIndicIFEval\n\t\n\nPaper | GitHub\nInstruction-following benchmarks remain predominantly English-centric, \nleaving a critical evaluation gap for the hundreds of millions of Indic \nlanguage speakers",
+      "tags": [
+        "task_categories:text-generation",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:ne",
+        "language:or"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/ncert-bench-lite",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "license:mit",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/Focus",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tFocus Dataset\n\t\n\nFocus is meta-evaluation benchmark designed to assess the robustness of evaluator VLMs across diverse Image-to-Text (I2T) and Text-to-Image (T2I) tasks. Please refer to our pa",
+      "tags": [
+        "task_categories:image-to-text",
+        "task_categories:visual-question-answering",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicCMix",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tIndicCMix\n\t\n\nMost Indic NLP data assumes people write in one script and one language at a time. Real chat looks nothing like that. You get Hindi words in Roman letters, English verbs in the mi",
+      "tags": [
+        "task_categories:translation",
+        "task_categories:text-generation",
+        "task_categories:automatic-speech-recognition",
+        "language:as",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/ncert-bench-vision-lite",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/clean-doc-bench",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/SpeechArenaBench",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tSpeechArenaBench\n\t\n\nSpeechArenaBench is a large-scale human-preference dataset for evaluating multilingual Text-to-Speech (TTS) systems across 10 Indian languages. It accompanies the paper",
+      "tags": [
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:kn",
+        "language:ml",
+        "language:mr",
+        "language:or",
+        "language:ta",
+        "language:te",
+        "language:ur"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ai4bharat/IndicContextEval",
+      "source": "huggingface_ai4bharat",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tIndicContextEval\n\t\n\nA Benchmark for Evaluating Context Utilisation in Audio Large Language Models Across 8 Indic Languages\nCode and resources: https://github.com/AI4Bharat/IndicContextEval",
+      "tags": [
+        "task_categories:automatic-speech-recognition",
+        "language:bn",
+        "language:gu",
+        "language:hi",
+        "language:ml",
+        "language:mr",
+        "language:or",
+        "language:te",
+        "language:ur",
+        "license:cc-by-4.0"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/iitb-english-hindi",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\n\n\t\n\t\t\n\t\tIITB-English-Hindi Parallel Corpus\n\t\n\n \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tAbout\n\t\n\nThe IIT Bombay English-Hindi corpus contains parallel corpus for English-Hindi as well as monolingual Hindi corpus collected fr",
+      "tags": [
+        "language:en",
+        "language:hi",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/iwn_wordlists",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "We provide the unique word list form the IndoWordnet (IWN) knowledge base.",
+      "tags": [
+        "task_categories:token-classification",
+        "annotations_creators:Shivam Mhaskar, Diptesh Kanojia",
+        "language_creators:found",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:as",
+        "language:bn",
+        "language:mni",
+        "language:gu",
+        "language:hi"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/HiNER-collapsed",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "This is the repository for HiNER - a large Hindi Named Entity Recognition dataset.",
+      "tags": [
+        "task_categories:token-classification",
+        "task_ids:named-entity-recognition",
+        "annotations_creators:expert-generated",
+        "language_creators:expert-generated",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:hi",
+        "license:cc-by-sa-4.0",
+        "size_categories:100K<n<1M",
+        "arxiv:2204.13743"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/HiNER-original",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "This is the dataset repository for HiNER Dataset accepted to be published at LREC 2022.\nThe dataset can help build sequence labelling models for the task Named Entity Recognitin for the Hindi language",
+      "tags": [
+        "task_categories:token-classification",
+        "task_ids:named-entity-recognition",
+        "annotations_creators:expert-generated",
+        "language_creators:expert-generated",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:hi",
+        "license:cc-by-sa-4.0",
+        "size_categories:100K<n<1M",
+        "arxiv:2204.13743"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/AI-OpenMic",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:1K<n<10K",
+        "format:audiofolder",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/PUB",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:question-answering",
+        "task_categories:zero-shot-classification",
+        "task_categories:text-classification",
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "size_categories:10K<n<100K",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/IITB-IndicMonoDoc",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "IITB Document level Monolingual Corpora for Indian languages. \n22 scheduled languages of India + English\n(1) Assamese, (2) Bengali, (3) Gujarati, (4) Hindi, (5) Kannada, (6) Kashmiri, (7) Konkani, (8)",
+      "tags": [
+        "task_categories:text-generation",
+        "language:hi",
+        "language:mr",
+        "language:gu",
+        "language:sa",
+        "language:ta",
+        "language:te",
+        "language:ml",
+        "language:ne",
+        "language:as"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/IITB-HGC",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Details\n\t\n\nThis repository consists the eye-tracking dataset released as part of EMNLP 2023 paper: Eyes Show the Way: Modelling Gaze Behaviour for Hallucination Detection . \nWe collect",
+      "tags": [
+        "language:en",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/RoundTripOCR-sanskrit",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "Post-OCR error correction dataset (train, test and validation set) for Sanskrit language generated using RoundTripOCR technique.\nCode: https://github.com/harshvivek14/RoundTripOCR\n",
+      "tags": [
+        "language:sa",
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/RoundTripOCR-bodo",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "Post-OCR error correction dataset (train, test and validation set) for Bodo language generated using RoundTripOCR technique.\nCode: https://github.com/harshvivek14/RoundTripOCR\n",
+      "tags": [
+        "license:apache-2.0",
+        "region:us",
+        "OCR",
+        "machine-translation",
+        "NLP"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/RoundTripOCR-konkani",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "Post-OCR error correction dataset (train, test and validation set) for Konkani language generated using RoundTripOCR technique.\nCode: https://github.com/harshvivek14/RoundTripOCR\n",
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us",
+        "ocr"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/RoundTripOCR-nepali",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "Post-OCR error correction dataset (train, test and validation set) for Nepali language generated using RoundTripOCR technique.\nCode: https://github.com/harshvivek14/RoundTripOCR\n",
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us",
+        "ocr"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/RoundTripOCR-marathi",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "Post-OCR error correction dataset (train, test and validation set) for Marathi language generated using RoundTripOCR technique.\nCode: https://github.com/harshvivek14/RoundTripOCR\n",
+      "tags": [
+        "language:mr",
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "cfilt/RoundTripOCR-hindi",
+      "source": "huggingface_IIT_Bombay_cfilt",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "Dataset will be uploaded soon.\n",
+      "tags": [
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Harsit/xnli2.0_train_bhojpuri",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "size_categories:100K<n<1M",
+        "format:csv",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Harsit/xnli2.0_bhojpuri",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "1rsh/speech-qa-bhojpuri-hi-karya",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "1rsh/translate-bhojpuri-hi-karya",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ankur02/bhojpuri",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\tFLEURS\n\t\n\nFleurs is the speech version of the FLoRes machine translation benchmark. \nWe use 2009 n-way parallel sentences from the FLoRes dev and devtest publicly available sets, in 102 langua",
+      "tags": [
+        "task_categories:automatic-speech-recognition",
+        "annotations_creators:expert-generated",
+        "annotations_creators:crowdsourced",
+        "annotations_creators:machine-generated",
+        "language_creators:crowdsourced",
+        "language_creators:expert-generated",
+        "multilinguality:multilingual",
+        "language:afr",
+        "language:amh",
+        "language:ara"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "SatyamDev/alpaca_data_cleaned_bhojpuri",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for Dataset Name\n\t\n\n\nThis repository contains a translated version of the Alpaca-Cleaned dataset, originally provided by Yahma on Hugging Face. The dataset has been translated int",
+      "tags": [
+        "task_categories:translation",
+        "task_categories:question-answering",
+        "language:bh",
+        "language:hi",
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "saillab/alpaca_bhojpuri_taco",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "This repository contains the dataset used for the TaCo paper.\nThe dataset follows the style outlined in the TaCo paper, as follows:\n{\n\"instruction\": \"instruction in xx\",\n\"input\": \"input in xx\",\n\"outpu",
+      "tags": [
+        "language:bho",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "KonthouKabiAI/bhojpuri-lr-v3",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "saillab/alpaca-bhojpuri-cleaned",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "This repository contains the dataset used for the TaCo paper.\nPlease refer to the paper for more details: OpenReview\nIf you have used our dataset, please cite it as follows:\nCitation\n@inproceedings{up",
+      "tags": [
+        "language:bho",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "pksx01/alpaca_bhojpuri_instruction",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "This dataset has been created from SatyamDev/alpaca_data_cleaned_bhojpuri for instruction finetuning purpose.\n",
+      "tags": [
+        "language:bh",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "nilayshenai/English-Bhojpuri_Translation_Dataset",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\tEnglish-Bhojpuri Parallel Dataset\n\t\n\n\n\t\n\t\t\n\t\tOverview\n\t\n\nA cleaned and structured collection of parallel English-Bhojpuri sentence pairs in JSON Lines (.jsonl) format. Designed for low-resourc",
+      "tags": [
+        "task_categories:translation",
+        "language:en",
+        "language:bh",
+        "license:mit",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ojhasatwik/bhojpuri_commentry_ipl",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "size_categories:n<1K",
+        "format:audiofolder",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "kumarmanishiiit/bhojpuri",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "task_categories:text-generation",
+        "language:bh",
+        "language:hi",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "kumarmanishiiit/bhojpuri_synthetic_dataset",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "task_categories:text-generation",
+        "language:bh",
+        "language:hi",
+        "license:apache-2.0",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "harshbheem/kreol-bhojpuri-ratings",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "",
+      "tags": [
+        "size_categories:n<1K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "abhiprd2000/Bhojpuri-Behavioral-Corpus-8K",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\t🚀 Bhojpuri Behavioral Corpus (Phase 2: Engineered Refinement)\n\t\n\n\n\n\n\n⚠️ NOTICE: Phase 2 Refinement\nThis repository contains the Phase 2 Engineered Refinement. This Phase 2 is automatically",
+      "tags": [
+        "language:bho",
+        "language:en",
+        "language:bh",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Devvrat024/Rural_Women_Bhojpuri",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\tRural Bhojpuri ASR Dataset\n\t\n\n\n\t\n\t\t\n\t\tDataset Description\n\t\n\nThis dataset is curated to foster the development of inclusive Automatic Speech Recognition (ASR) systems, with a special focus on ",
+      "tags": [
+        "task_categories:automatic-speech-recognition",
+        "language:bho",
+        "language:hi",
+        "license:cc-by-sa-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Afuu-coder/asteria-bhojpuri-assamese-civic-qa",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": false,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tAsteria — Bhojpuri & Assamese Civic Q&A Dataset\n\t\n\nA dataset of government scheme Q&A pairs in Bhojpuri and Assamese — two low-resource Indian languages.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n",
+      "tags": [
+        "language:bho",
+        "language:asm",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "sidddd625/adaption-digital-payments-and-banking-terms-and-topics-hindi-marathi-bhojpuri-maithili",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\nThis dataset is a remastered version prepared using Adaption's Adaptive Data platform.\n\n\t\n\t\t\n\t\n\t\n\t\tadaption-digital payments and Banking terms and topics- Hindi, Marathi, Bhojpuri, Maithili\n\t\n\nThis d",
+      "tags": [
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:en",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Satyam810/BhojpuriCorpus",
+      "source": "huggingface_bhojpuri_search",
+      "has_hindi": true,
+      "has_bhojpuri": true,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tBhojpuri Corpus (BhojpuriCorpus) — Monolingual Pretraining Dataset for Bhojpuri (bho)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nBhojpuriCorpus is a monolingual pretraining dataset for the Bhojpuri langua",
+      "tags": [
+        "task_categories:text-generation",
+        "task_ids:language-modeling",
+        "annotations_creators:no-annotation",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:bho",
+        "license:other",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:text"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "bigscience-data/roots_indic-hi_iitb_english_hindi_corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "ROOTS Subset: roots_indic-hi_iitb_english_hindi_corpus\n\n\t\n\t\t\n\t\tIITB English-Hindi Corpus\n\t\n\n\nDataset uid: iitb_english_hindi_corpus\n\n\n\t\n\t\t\n\t\tDescription\n\t\n\nThe IIT Bombay English-Hindi corpus contains",
+      "tags": [
+        "language:hi",
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "anirudhlakhotia/roots_indic-hi_iitb_english_hindi_corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "predictionguard/english-hindi-marathi-konkani-corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ar5entum/hindi-english-roman-devnagiri-transliteration-corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "thoshith/hindi-english-raw-text-corpus-uncleaned",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:100M<n<1B",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ltrciiith/The-LTRC-Hindi-Telugu-Parallel-Corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tDataset Card for Dataset Name\n\t\n\nThe-LTRC-Hindi-Telugu-Parallel-Corpus\n\n\t\n\t\t\n\t\tDataset Size and Domains\n\t\n\n506178 parallel sentences for Chemistry, Law, News & General, HealthCare, Education O",
+      "tags": [
+        "language:hi",
+        "language:te",
+        "license:cc-by-nc-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "DataoceanAI/Dolphin_Model_Hindi-Conversational-Speech-Recognition-Corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tID\n\t\n\nKing-ASR-323\n\n\t\n\t\t\n\t\tDuration\n\t\n\n294 hours\n\n\t\n\t\t\n\t\tRecording Device\n\t\n\nMobile\n\n\t\n\t\t\n\t\tDescription\n\t\n\nThis dataset was recorded in a quiet office/home environment, with a total of 200 spe",
+      "tags": [
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "DataoceanAI/Dolphin_Model_Hindi-Speech-Recognition-Corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tID\n\t\n\nKing-ASR-060\n\n\t\n\t\t\n\t\tDuration\n\t\n\n468.9 hours\n\n\t\n\t\t\n\t\tRecording Device\n\t\n\nDesktop\n\n\t\n\t\t\n\t\tDescription\n\t\n\nThis dataset was recorded in a quiet office environment, with the participation of",
+      "tags": [
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "upperwal/roots_indic-hi_iitb_english_hindi_corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ameykaran/hindi-text-corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tHindi text corpus\n\t\n\nGathered and cleaned from IndicCorpV2 Hindi corpus.\n",
+      "tags": [
+        "size_categories:1M<n<10M",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ASR-UWC/hindi_asr_corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "uvaidya/hindi-hinglish-cpt-corpus-50b",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "uvaidya/hindi-hinglish-cpt-corpus-large",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "uvaidya/hindi-hinglish-cpt-corpus-v3",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "swapedoc/hindi-kumaoni-parallel-corpus",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tHindi ↔ Kumaoni Parallel Corpus\n\t\n\nFirst publicly available clean Hindi-Kumaoni parallel translation dataset.\n\n\t\n\t\t\n\t\tDataset Details\n\t\n\n\nLanguage pair: Hindi (hi) ↔ Kumaoni (kum, ISO 639-3: k",
+      "tags": [
+        "task_categories:translation",
+        "language:hi",
+        "language:kum",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "pratikkalamkar/Hindi_Movie_Script_Corpus_by_Pratik_Kalamkar",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:hi",
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:100K<n<1M",
+        "format:text",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us",
+        "nlp"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "fhai50032/Hindi_corpus-4096-packed-qtk-1.37M",
+      "source": "huggingface_hindi_corpus_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tfhai50032/Hindi_corpus-4096-packed-qtk-1.37M\n\t\n\nPacked pretraining corpus, 1,369,441 rows x 4096 tokens = 5.609B tokens, tokenized with\nfhai50032/QTK-81K.\n\n\t\n\t\t\n\t\n\t\n\t\tFormat\n\t\n\n\n\t\n\t\t\ncolum",
+      "tags": [
+        "language:hi",
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Punjabi",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Gujarati",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:gu",
+        "license:cc-by-nc-4.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Kannada",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:kn",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Malayalam",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:ml",
+        "license:cc-by-nc-4.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Marathi",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:mr",
+        "license:cc-by-nc-4.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Oriya",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:or",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Tamil",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:ta",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Telugu",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:te",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "Sakshamrzt/IndicNLP-Multilingual",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "task_categories:text-classification",
+        "language:gu",
+        "language:pa",
+        "language:or",
+        "language:te",
+        "language:ta",
+        "language:ml",
+        "language:mr",
+        "language:kn",
+        "license:cc-by-nc-4.0"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "mteb/IndicNLPNewsClassification",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "\n  IndicNLPNewsClassification\n  An MTEB dataset\n  Massive Text Embedding Benchmark\n\n\nA News classification dataset in multiple Indian regional languages.\n\n\t\n\t\t\n\n\n\n\n\t\t\nTask category\nt2c\n\n\nDomains\nNews,",
+      "tags": [
+        "task_categories:text-classification",
+        "task_ids:topic-classification",
+        "annotations_creators:expert-annotated",
+        "multilinguality:multilingual",
+        "language:guj",
+        "language:kan",
+        "language:mal",
+        "language:mar",
+        "language:ori",
+        "language:pan"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "ayushbagaria17/indic-nlp",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": "\n\t\n\t\t\n\t\tL3Cube-IndicNews\n\t\n\nL3Cube-IndicNews, is a multilingual text classification corpus aimed at curating a high-quality dataset for Indian regional languages, with a specific focus on news headlin",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2401.02254",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "mteb/indic_nlp_news",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "arjg/IndicNLP",
+      "source": "huggingface_indicnlp_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "aashay96/indic_language_corpus",
+      "source": "huggingface_indic_language_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "license:cc",
+        "size_categories:10M<n<100M",
+        "format:text",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "smudkavi/indic_language_corpus",
+      "source": "huggingface_indic_language_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "license:mit",
+        "modality:text",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "mashriram/AI4Bharat-Indic-Languages-and-Cultures",
+      "source": "huggingface_indic_language_search",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "",
+      "tags": [
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/9.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "=\"preload\" as=\"image\" href=\"/assets/wordcloudtransparent.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/9.png\"/><link",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/10.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": ".blob.core.windows.net/ai4bwebsite/data-collection-new/9.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/10.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/11.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/10.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/11.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/12.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/11.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/12.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/13.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/12.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/13.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/14.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/13.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/14.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/15.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/14.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/15.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/16.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/15.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/16.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/17.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "tatic/chunks/app/layout-acc977a71ea15a45.js\" async=\"\"></script><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/17.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/18.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/17.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/18.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/19.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/18.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/19.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/20.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/19.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/20.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/21.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/20.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/21.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/22.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/21.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/22.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/23.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/22.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/23.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/24.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/23.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/24.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/25.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/24.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/25.png\"/><lin",
+      "size": "unknown"
+    },
+    {
+      "id": "https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/26.png",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "blob.core.windows.net/ai4bwebsite/data-collection-new/25.png\"/><link rel=\"preload\" as=\"image\" href=\"https://shoonyastorageproduction.blob.core.windows.net/ai4bwebsite/data-collection-new/26.png\"/><met",
+      "size": "unknown"
+    },
+    {
+      "id": "https://indicnlp.ai4bharat.org/adddataset/",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "<li>\n            \n                <span class=\"flex\">\n                    <a href=\"/adddataset/\" class=\"gdoc-nav__entry \">\n                        Add a Dataset\n                    </a>\n              ",
+      "size": "unknown"
+    },
+    {
+      "id": "https://indicnlp.ai4bharat.org/corpora/#corpus-format",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "e__anchorwrap\"><h3 id=\"corpus-format\">Corpus Format<a data-clipboard-text=\"http://localhost/corpora/#corpus-format\" class=\"gdoc-page__anchor gdoc-page__anchor--right clip\" aria-label=\"Anchor Corpus Fo",
+      "size": "unknown"
+    },
+    {
+      "id": "https://indicnlp.ai4bharat.org/corpora/#downloads",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "/h3></div>\n<p>The corpus is a single large text file containing one sentence per line. The <a href=\"#downloads\">publicly released version</a> is randomly shuffled, untokenized and deduplicated.</p>\n<d",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/ETfz3fB3uKdCrfYY5h0K4QwBwuqeSQ17w6nMc1dlOda_eg?e=6nDbkl&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": ">\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>as</td>\n<td>0.60M</td>\n<td>1.39M</td>\n<td>32.6M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/ETfz3fB3uKdCrfYY5h0K4",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EXlcZP77M2BLrVsFcpebcVEBDldXgCKh334weoWRbLRh4A?e=uGNaaF&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>bn</td>\n<td>3.83M</td>\n<td>39.9M</td>\n<td>836M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EXlcZP77M2BLrVsFcpebc",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EVtm9TAd_KNLue_107jFpwoBeY2Rml_pP-vNQtf-CgaIYA?e=ErTcU0&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "d=1\">link</a></td>\n</tr>\n<tr>\n<td>en</td>\n<td>3.49M</td>\n<td>54.3M</td>\n<td>1.22B</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EVtm9TAd_KNLue_107jFp",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EawfDxTNnYZFvmH_Gzcc-PsB1EhVUrj-yPfdFSvc8zrOaA?e=wpe4iS&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>gu</td>\n<td>2.63M</td>\n<td>41.1M</td>\n<td>719M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EawfDxTNnYZFvmH_Gzcc-",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EQ-iFqR25dpBsTvM5gtiq4gBKJEUjdOL7UaR7Qyq4BppXg?e=cM85WM&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "d=1\">link</a></td>\n</tr>\n<tr>\n<td>hi</td>\n<td>4.95M</td>\n<td>63.1M</td>\n<td>1.86B</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EQ-iFqR25dpBsTvM5gtiq",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EZGVhzgIYi1EhOLAGFzWoI0BqnHi8Iz8TlLmOGMcJK93Ww?e=vfoCme&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>kn</td>\n<td>3.76M</td>\n<td>53.3M</td>\n<td>713M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EZGVhzgIYi1EhOLAGFzWo",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EQYtgDqJKtpLnoCVPvKvSvcBhh2mmeiqZhO58aRwS6UCVA?e=CbcQna&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>ml</td>\n<td>4.75M</td>\n<td>50.2M</td>\n<td>721M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EQYtgDqJKtpLnoCVPvKvS",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EU01E9LfSMJKlJQYObwLwRIBHD6gSet4uKbQwoTGqcb4YA?e=NNiPdh&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>mr</td>\n<td>2.31M</td>\n<td>34.0M</td>\n<td>551M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EU01E9LfSMJKlJQYObwLw",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/ESMQWhhrUaJBlh1qiEcyrYcBno-0cVJyHjHzO8m1h2P0UA?e=toRScw&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>or</td>\n<td>0.69M</td>\n<td>6.94M</td>\n<td>107M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/ESMQWhhrUaJBlh1qiEcyr",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/Ea_Am4EafJhPgCzAxm39BGEBGQbaVLQxShDr-bYOkuM2Vg?e=1DiReE&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>pa</td>\n<td>2.64M</td>\n<td>29.2M</td>\n<td>773M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/Ea_Am4EafJhPgCzAxm39B",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/ESWg98k00UZHv9ZikQH7ARsBQ1PPGIvV59FjOG3I6v9YVQ?e=lf4Idp&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>ta</td>\n<td>4.41M</td>\n<td>31.5M</td>\n<td>582M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/ESWg98k00UZHv9ZikQH7A",
+      "size": "unknown"
+    },
+    {
+      "id": "https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EShEqp0xf2dKoxLhRpre-s0BFsaPhgFTFrotIRj3-vfdHA?e=q8xCac&amp;download=1",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "ad=1\">link</a></td>\n</tr>\n<tr>\n<td>te</td>\n<td>3.98M</td>\n<td>47.9M</td>\n<td>674M</td>\n<td><a href=\"https://ai4b-my.sharepoint.com/:u:/g/personal/sumanthdoddapaneni_ai4bharat_org/EShEqp0xf2dKoxLhRpre-",
+      "size": "unknown"
+    },
+    {
+      "id": "https://indicnlp.ai4bharat.org/corpora/#processing-corpus",
+      "source": "ai4bharat_web",
+      "has_hindi": false,
+      "has_bhojpuri": false,
+      "description": "rwrap\"><h3 id=\"processing-corpus\">Processing Corpus<a data-clipboard-text=\"http://localhost/corpora/#processing-corpus\" class=\"gdoc-page__anchor gdoc-page__anchor--right clip\" aria-label=\"Anchor Proce",
+      "size": "unknown"
+    },
+    {
+      "id": "http://purl.org/dc/dcmitype/Dataset",
+      "source": "ai4bharat_web",
+      "has_hindi": true,
+      "has_bhojpuri": false,
+      "description": ".org/l/by-nc/4.0/88x31.png\" /></a><br /></p>\n<p/>\n<span xmlns:dct=\"http://purl.org/dc/terms/\" href=\"http://purl.org/dc/dcmitype/Dataset\" property=\"dct:title\" rel=\"dct:type\">IndicCorp</span> is license",
+      "size": "unknown"
+    }
+  ]
+}
