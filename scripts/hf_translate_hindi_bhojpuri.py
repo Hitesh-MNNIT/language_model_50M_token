@@ -11,7 +11,7 @@ Usage:
     python3 scripts/hf_translate_hindi_bhojpuri.py \
         --input hindi/data/raw/aryabhatta_maths_hindi.txt \
         --max-docs 5000 \
-        --hf-token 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
+        --hf-token $HF_TOKEN
 """
 
 import sys
@@ -173,8 +173,8 @@ def main():
                         help="Input Hindi text file (relative to lma-project/)")
     parser.add_argument("--max-docs", type=int, default=2000,
                         help="Max docs to translate")
-    parser.add_argument("--hf-token", default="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",
-                        help="HuggingFace API token")
+    parser.add_argument("--hf-token", default=os.environ.get("HF_TOKEN", ""),
+                        help="HuggingFace API token (or set HF_TOKEN env var)")
     parser.add_argument("--output", default=None,
                         help="Output file (default: synth/synth_hf_translated.txt)")
     parser.add_argument("--batch-size", type=int, default=BATCH_SIZE)

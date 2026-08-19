@@ -56,21 +56,21 @@ See [`report/assignment_report_v3.md`](report/assignment_report_v3.md) for full 
 
 **Linux / macOS:**
 ```bash
-git clone <repo-url> lma-project
-cd lma-project
+git clone <repo-url> individual-project-Hitesh-MNNIT
+cd individual-project-Hitesh-MNNIT
 ```
 
 **Windows (Command Prompt or PowerShell):**
 ```bat
-git clone <repo-url> lma-project
-cd lma-project
+git clone <repo-url> individual-project-Hitesh-MNNIT
+cd individual-project-Hitesh-MNNIT
 ```
 
 ---
 
 ### Step 2 — Set the PYTHONPATH to vendored packages
 
-All dependencies are in the `pylibs/` folder (one level above `lma-project/`). Set `PYTHONPATH` so Python finds them without `pip install`.
+All dependencies are in the `pylibs/` folder (one level above `individual-project-Hitesh-MNNIT/`). Set `PYTHONPATH` so Python finds them without `pip install`.
 
 **Linux / macOS (bash/zsh):**
 ```bash
@@ -134,9 +134,9 @@ pip install -r requirements.txt
 Download the data archives from the links below and extract them into the correct folders:
 
 ```
-lma-project/
+individual-project-Hitesh-MNNIT/
   hindi/data/
-    raw/          ← hindi raw corpora (18 files)
+    raw/          ← hindi raw corpora (18 files) 
     processed/    ← train.txt (5.57 GB), val.txt, test.txt
   bhojpuri/data/
     raw/          ← bhojpuri raw corpora (13 files)
@@ -162,7 +162,7 @@ lma-project/
 
 **Linux / macOS:**
 ```bash
-# From inside lma-project/
+# From inside individual-project-Hitesh-MNNIT/
 python3 -m jupyter lab phase1_pipeline.ipynb
 ```
 
@@ -186,7 +186,7 @@ If you want to regenerate processed data from raw files:
 
 **Linux / macOS:**
 ```bash
-cd lma-project
+cd individual-project-Hitesh-MNNIT
 
 # Hindi preprocessing (reads from hindi/data/raw/ and hindi/data/manual/)
 python3 hindi/data/process.py
@@ -207,7 +207,7 @@ python3 scripts/train_tokenizer.py --language bhojpuri --mode sp_unigram
 
 **Windows:**
 ```bat
-cd lma-project
+cd individual-project-Hitesh-MNNIT
 
 python hindi\data\process.py
 python bhojpuri\data\process.py
@@ -244,7 +244,7 @@ python scripts\train_tokenizer.py --language bhojpuri --mode sp_unigram
 ## Repository Structure
 
 ```
-lma-project/
+individual-project-Hitesh-MNNIT/
   README.md                  # this file — setup + results + reproduction steps
   phase1_pipeline.ipynb      # Phase 1 main notebook (entry point)
   check_tokens.py            # quick token count verification
@@ -291,10 +291,18 @@ pylibs/                      # Vendored Python packages (no pip install needed)
 *(Upload large artifacts after Phase 1 submission — datasets, tokenizers, checkpoints)*
 
 **Phase 1 — Data & Tokenizers**
-- Hindi processed splits (train 5.57 GB / val 56 MB / test 57 MB): TBD
-- Bhojpuri processed splits (train 4.2 GB / val 40 MB / test 41 MB): TBD
-- Bhojpuri synthetic data (`synth_hindi_to_bhojpuri.txt`, 3.1 GB): TBD
+
+Hindi:
+- Hindi raw corpora: [Google Drive](https://drive.google.com/drive/folders/1ZtlJ0jt8cLzY6jIweY1BDJ18Bkqop-Iy)
+- Hindi manual data: [Google Drive](https://drive.google.com/drive/folders/1dmHUYUCQZju4I5oafLBAYc5SuhvYW-Mi)
+- Hindi processed splits (train 5.57 GB / val 56 MB / test 57 MB): [Google Drive](https://drive.google.com/drive/folders/1yDA9GxJ428d48vJa35AHyvbuPqr1e07r)
 - Hindi tokenizers — all 4 modes (bytelevel, metaspace, sp_bpe, sp_unigram): TBD
+
+Bhojpuri:
+- Bhojpuri raw corpora: [Google Drive](https://drive.google.com/drive/folders/1LyygqfL3sYp7Y-RR2_piVtFVc2c7cJa2)
+- Bhojpuri manual data: [Google Drive](https://drive.google.com/drive/folders/1NQ60eAB4y2gas6ML_FyXKsPUqJ1DCm9O)
+- Bhojpuri processed splits (train 4.2 GB / val 40 MB / test 41 MB): [Google Drive](https://drive.google.com/drive/folders/1JOE37JZvNFhQfuxuYVNu5N_WigTG1hwG)
+- Bhojpuri synthetic data (`synth_hindi_to_bhojpuri.txt`, 3.1 GB): TBD
 - Bhojpuri tokenizers — bytelevel, metaspace, sp_bpe (sp_unigram pending): TBD
 
 **Phase 2 — Model Checkpoints** *(to be filled after Phase 2)*
