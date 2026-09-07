@@ -364,59 +364,41 @@ None captures semantic coherence or grammatical correctness — qualitative eval
 
 #### Layer 0 — All Heads (120K checkpoint)
 
-![Layer 0 Head 0 (120K)](phase2_attn_h_layer0_head0_120k.png)
-![Layer 0 Head 1 (120K)](phase2_attn_h_layer0_head1_120k.png)
-![Layer 0 Head 2 (120K)](phase2_attn_h_layer0_head2_120k.png)
-![Layer 0 Head 3 (120K)](phase2_attn_h_layer0_head3_120k.png)
-![Layer 0 Head 4 (120K)](phase2_attn_h_layer0_head4_120k.png)
-![Layer 0 Head 5 (120K)](phase2_attn_h_layer0_head5_120k.png)
+| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
+|--------|--------|--------|--------|--------|--------|
+| ![H0](phase2_attn_h_layer0_head0_120k.png) | ![H1](phase2_attn_h_layer0_head1_120k.png) | ![H2](phase2_attn_h_layer0_head2_120k.png) | ![H3](phase2_attn_h_layer0_head3_120k.png) | ![H4](phase2_attn_h_layer0_head4_120k.png) | ![H5](phase2_attn_h_layer0_head5_120k.png) |
 
 #### Layer 0 — All Heads (240K checkpoint)
 
-![Layer 0 Head 0 (240K)](phase2_attn_h_layer0_head0_240k.png)
-![Layer 0 Head 1 (240K)](phase2_attn_h_layer0_head1_240k.png)
-![Layer 0 Head 2 (240K)](phase2_attn_h_layer0_head2_240k.png)
-![Layer 0 Head 3 (240K)](phase2_attn_h_layer0_head3_240k.png)
-![Layer 0 Head 4 (240K)](phase2_attn_h_layer0_head4_240k.png)
-![Layer 0 Head 5 (240K)](phase2_attn_h_layer0_head5_240k.png)
+| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
+|--------|--------|--------|--------|--------|--------|
+| ![H0](phase2_attn_h_layer0_head0_240k.png) | ![H1](phase2_attn_h_layer0_head1_240k.png) | ![H2](phase2_attn_h_layer0_head2_240k.png) | ![H3](phase2_attn_h_layer0_head3_240k.png) | ![H4](phase2_attn_h_layer0_head4_240k.png) | ![H5](phase2_attn_h_layer0_head5_240k.png) |
 
 #### Layer 6 (last) — All Heads (120K checkpoint)
 
-![Layer 6 Head 0 (120K)](phase2_attn_h_layer6_head0_120k.png)
-![Layer 6 Head 1 (120K)](phase2_attn_h_layer6_head1_120k.png)
-![Layer 6 Head 2 (120K)](phase2_attn_h_layer6_head2_120k.png)
-![Layer 6 Head 3 (120K)](phase2_attn_h_layer6_head3_120k.png)
-![Layer 6 Head 4 (120K)](phase2_attn_h_layer6_head4_120k.png)
-![Layer 6 Head 5 (120K)](phase2_attn_h_layer6_head5_120k.png)
+| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
+|--------|--------|--------|--------|--------|--------|
+| ![H0](phase2_attn_h_layer6_head0_120k.png) | ![H1](phase2_attn_h_layer6_head1_120k.png) | ![H2](phase2_attn_h_layer6_head2_120k.png) | ![H3](phase2_attn_h_layer6_head3_120k.png) | ![H4](phase2_attn_h_layer6_head4_120k.png) | ![H5](phase2_attn_h_layer6_head5_120k.png) |
 
 #### Layer 6 (last) — All Heads (240K checkpoint)
 
-![Layer 6 Head 0 (240K)](phase2_attn_h_layer6_head0_240k.png)
-![Layer 6 Head 1 (240K)](phase2_attn_h_layer6_head1_240k.png)
-![Layer 6 Head 2 (240K)](phase2_attn_h_layer6_head2_240k.png)
-![Layer 6 Head 3 (240K)](phase2_attn_h_layer6_head3_240k.png)
-![Layer 6 Head 4 (240K)](phase2_attn_h_layer6_head4_240k.png)
-![Layer 6 Head 5 (240K)](phase2_attn_h_layer6_head5_240k.png)
+| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
+|--------|--------|--------|--------|--------|--------|
+| ![H0](phase2_attn_h_layer6_head0_240k.png) | ![H1](phase2_attn_h_layer6_head1_240k.png) | ![H2](phase2_attn_h_layer6_head2_240k.png) | ![H3](phase2_attn_h_layer6_head3_240k.png) | ![H4](phase2_attn_h_layer6_head4_240k.png) | ![H5](phase2_attn_h_layer6_head5_240k.png) |
 
 ### 6.2 Model L — Attention Heatmaps (120K steps)
 
 #### Layer 0 — All Heads
 
-![Layer 0 Head 0](phase2_attn_l_layer0_head0.png)
-![Layer 0 Head 1](phase2_attn_l_layer0_head1.png)
-![Layer 0 Head 2](phase2_attn_l_layer0_head2.png)
-![Layer 0 Head 3](phase2_attn_l_layer0_head3.png)
-![Layer 0 Head 4](phase2_attn_l_layer0_head4.png)
-![Layer 0 Head 5](phase2_attn_l_layer0_head5.png)
+| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
+|--------|--------|--------|--------|--------|--------|
+| ![H0](phase2_attn_l_layer0_head0.png) | ![H1](phase2_attn_l_layer0_head1.png) | ![H2](phase2_attn_l_layer0_head2.png) | ![H3](phase2_attn_l_layer0_head3.png) | ![H4](phase2_attn_l_layer0_head4.png) | ![H5](phase2_attn_l_layer0_head5.png) |
 
 #### Layer 9 (last) — All Heads
 
-![Layer 9 Head 0](phase2_attn_l_layer9_head0.png)
-![Layer 9 Head 1](phase2_attn_l_layer9_head1.png)
-![Layer 9 Head 2](phase2_attn_l_layer9_head2.png)
-![Layer 9 Head 3](phase2_attn_l_layer9_head3.png)
-![Layer 9 Head 4](phase2_attn_l_layer9_head4.png)
-![Layer 9 Head 5](phase2_attn_l_layer9_head5.png)
+| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
+|--------|--------|--------|--------|--------|--------|
+| ![H0](phase2_attn_l_layer9_head0.png) | ![H1](phase2_attn_l_layer9_head1.png) | ![H2](phase2_attn_l_layer9_head2.png) | ![H3](phase2_attn_l_layer9_head3.png) | ![H4](phase2_attn_l_layer9_head4.png) | ![H5](phase2_attn_l_layer9_head5.png) |
 
 ### 6.3 Attention Entropy (Layer × Head)
 
