@@ -1,0 +1,26 @@
+# Model L — Bhojpuri, vocab=16,000
+language: bhojpuri
+vocab_size: 16000
+d_model: 384
+n_layers: 10      # vocab=16K takes 6.1M params; 10 layers keeps total ~24.0M ≈ 25M target
+n_heads: 6
+d_ff: 1536
+max_seq_len: 256
+dropout: 0.1
+
+# Paths on Google Drive (Colab) — override locally if needed
+tokenizer_path: /content/drive/MyDrive/lma-project/bhojpuri/tokenizer/sp_bpe/tokenizer_bhojpuri.model
+train_data: /content/drive/MyDrive/lma-project/bhojpuri/data/processed/train.txt
+val_data: /content/drive/MyDrive/lma-project/bhojpuri/data/processed/val.txt
+test_data: /content/drive/MyDrive/lma-project/bhojpuri/data/processed/test.txt
+checkpoint_dir: /content/drive/MyDrive/lma-project/checkpoints/model_l
+
+batch_size: 32
+max_steps: 240000
+warmup_steps: 2000
+lr: 3.0e-4
+weight_decay: 0.1
+grad_clip: 1.0
+log_every: 100
+val_every: 1000
+save_every: 5000

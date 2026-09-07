@@ -13,7 +13,7 @@ Usage:
         --input hindi/data/raw/fineweb2_hi.txt \
         --workers 4 \
         --max-docs 50000 \
-        --hf-token $HF_TOKEN
+        --hf-token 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
 """
 
 import sys
@@ -191,7 +191,7 @@ def main():
     parser.add_argument("--workers", type=int, default=4,
                         help="Number of parallel translation threads (default 4)")
     parser.add_argument("--hf-token",
-                        default=os.environ.get("HF_TOKEN", ""))
+                        default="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")
     parser.add_argument("--output", default=None)
     parser.add_argument("--batch-size", type=int, default=8)
     args = parser.parse_args()
