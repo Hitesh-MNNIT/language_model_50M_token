@@ -364,12 +364,12 @@ None captures semantic coherence or grammatical correctness — qualitative eval
 
 #### Layer 0 — All Heads (120K checkpoint)
 
-![Layer 0 Head 0 (120K)](phase2_attn_h_layer0_head0.png)
-![Layer 0 Head 1 (120K)](phase2_attn_h_layer0_head1.png)
-![Layer 0 Head 2 (120K)](phase2_attn_h_layer0_head2.png)
-![Layer 0 Head 3 (120K)](phase2_attn_h_layer0_head3.png)
-![Layer 0 Head 4 (120K)](phase2_attn_h_layer0_head4.png)
-![Layer 0 Head 5 (120K)](phase2_attn_h_layer0_head5.png)
+![Layer 0 Head 0 (120K)](phase2_attn_h_layer0_head0_120k.png)
+![Layer 0 Head 1 (120K)](phase2_attn_h_layer0_head1_120k.png)
+![Layer 0 Head 2 (120K)](phase2_attn_h_layer0_head2_120k.png)
+![Layer 0 Head 3 (120K)](phase2_attn_h_layer0_head3_120k.png)
+![Layer 0 Head 4 (120K)](phase2_attn_h_layer0_head4_120k.png)
+![Layer 0 Head 5 (120K)](phase2_attn_h_layer0_head5_120k.png)
 
 #### Layer 0 — All Heads (240K checkpoint)
 
@@ -382,12 +382,12 @@ None captures semantic coherence or grammatical correctness — qualitative eval
 
 #### Layer 6 (last) — All Heads (120K checkpoint)
 
-![Layer 6 Head 0 (120K)](phase2_attn_h_layer6_head0.png)
-![Layer 6 Head 1 (120K)](phase2_attn_h_layer6_head1.png)
-![Layer 6 Head 2 (120K)](phase2_attn_h_layer6_head2.png)
-![Layer 6 Head 3 (120K)](phase2_attn_h_layer6_head3.png)
-![Layer 6 Head 4 (120K)](phase2_attn_h_layer6_head4.png)
-![Layer 6 Head 5 (120K)](phase2_attn_h_layer6_head5.png)
+![Layer 6 Head 0 (120K)](phase2_attn_h_layer6_head0_120k.png)
+![Layer 6 Head 1 (120K)](phase2_attn_h_layer6_head1_120k.png)
+![Layer 6 Head 2 (120K)](phase2_attn_h_layer6_head2_120k.png)
+![Layer 6 Head 3 (120K)](phase2_attn_h_layer6_head3_120k.png)
+![Layer 6 Head 4 (120K)](phase2_attn_h_layer6_head4_120k.png)
+![Layer 6 Head 5 (120K)](phase2_attn_h_layer6_head5_120k.png)
 
 #### Layer 6 (last) — All Heads (240K checkpoint)
 
@@ -422,7 +422,7 @@ None captures semantic coherence or grammatical correctness — qualitative eval
 
 **Model H — 120K:**
 
-![Model H Attention Entropy 120K](phase2_attn_entropy_h.png)
+![Model H Attention Entropy 120K](phase2_attn_entropy_h_120k.png)
 
 **Model H — 240K (more specialised, lower entropy in deep layers):**
 
@@ -451,7 +451,7 @@ Layer 9:  [1.078 0.873 0.856 0.918 0.622 1.023]
 
 **Model H — 120K:**
 
-![Model H Attention Distance 120K](phase2_attn_distance_h.png)
+![Model H Attention Distance 120K](phase2_attn_distance_h_120k.png)
 
 **Model H — 240K:**
 
