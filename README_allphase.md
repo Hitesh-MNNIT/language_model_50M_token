@@ -1,6 +1,7 @@
 # LMA Individual Project — Monolingual Transformer LMs
 
-**Language Models and Agents — Monsoon 2026**
+**Language Models and Agents — Monsoon 2026**  
+**Author:** Hitesh Kumar (hitesh.k@research.iiit.ac.in)
 
 Building and Analyzing Monolingual Transformer LMs in Two Indian Languages.
 
@@ -16,9 +17,13 @@ Building and Analyzing Monolingual Transformer LMs in Two Indian Languages.
 | Phase | Report | Format | Description |
 |-------|--------|--------|-------------|
 | All phases | [`report/final_report.pdf`](report/final_report.pdf) | PDF | **Consolidated 8-page report — submit this** |
+| All phases | [`report/final_report.tex`](report/final_report.tex) | LaTeX | Source for the PDF |
 | Phase 1 | [`report/assignment_report_v3.md`](report/assignment_report_v3.md) | Markdown | Data pipeline, tokenizer comparison, corpus stats |
+| Phase 1 (earlier drafts) | [`report/assignment_report_v2.md`](report/assignment_report_v2.md) · [`report/assignment_report.md`](report/assignment_report.md) | Markdown | Prior Phase 1 drafts |
 | Phase 2 | [`report/assignment_report_phase-2.md`](report/assignment_report_phase-2.md) | Markdown | Architecture, training curves, generation quality, attention heatmaps |
 | Phase 3 | [`report/assignment_report_phase-3.md`](report/assignment_report_phase-3.md) | Markdown | SFT results, reasoning accuracy, attention analysis, qualitative examples |
+| Phase 2 (supplementary) | [`report/phase2_cpu_report.md`](report/phase2_cpu_report.md) · [`report/phase2_qa.md`](report/phase2_qa.md) · [`report/phase2_qa_2.md`](report/phase2_qa_2.md) | Markdown | CPU profiling, Q&A notes |
+| Phase 3 (detail) | [`report/in_detail.md`](report/in_detail.md) | Markdown | Extended Phase 3 detail notes |
 
 ---
 
@@ -196,8 +201,8 @@ Mean attention distance decreases in all layers (L04: −1.09 tokens, L05: −0.
 
 | Model | Notebook | Open in Colab |
 |-------|----------|---------------|
-| Model H (Hindi) | `phase3_hindi_colab.ipynb` | [Open](https://colab.research.google.com/drive/1eSTREIIRuSBjF6rGuqLPtDck2TTwnIjj) |
-| Model L (Bhojpuri) | `phase3_bhojpuri_colab.ipynb` | [Open](https://colab.research.google.com/drive/1PFE8RCUJczdmJOqD6E5AKXuAsDr6JN7z) |
+| Model H (Hindi) | `phase3_hindi_colab.ipynb` | [Open](https://colab.research.google.com/drive/1HdFhQsFszEJFf5GQ2xAKvd9967k9Znxm#scrollTo=t61GRkTQ3lJQ) |
+| Model L (Bhojpuri) | `phase3_bhojpuri_colab.ipynb` | [Open](https://colab.research.google.com/drive/1GJZ-_2RMAkvWqDB8ipYsRo6GPNyBgkRg#scrollTo=e5cb73a1) |
 
 See [`report/assignment_report_phase-3.md`](report/assignment_report_phase-3.md) for full analysis.
 
@@ -218,8 +223,8 @@ Phase 2 training requires a GPU. The notebooks are designed for Google Colab fre
 
 Open the notebook for your target language:
 
-- **Hindi (Model H):** [https://colab.research.google.com/drive/1eSTREIIRuSBjF6rGuqLPtDck2TTwnIjj](https://colab.research.google.com/drive/1eSTREIIRuSBjF6rGuqLPtDck2TTwnIjj)
-- **Bhojpuri (Model L):** [https://colab.research.google.com/drive/1PFE8RCUJczdmJOqD6E5AKXuAsDr6JN7z](https://colab.research.google.com/drive/1PFE8RCUJczdmJOqD6E5AKXuAsDr6JN7z)
+- **Hindi (Model H):** [https://colab.research.google.com/drive/1HdFhQsFszEJFf5GQ2xAKvd9967k9Znxm](https://colab.research.google.com/drive/1HdFhQsFszEJFf5GQ2xAKvd9967k9Znxm#scrollTo=t61GRkTQ3lJQ)
+- **Bhojpuri (Model L):** [https://colab.research.google.com/drive/1GJZ-_2RMAkvWqDB8ipYsRo6GPNyBgkRg](https://colab.research.google.com/drive/1GJZ-_2RMAkvWqDB8ipYsRo6GPNyBgkRg#scrollTo=e5cb73a1)
 
 ---
 
@@ -625,8 +630,8 @@ pylibs/                          # vendored Python packages (no pip install need
 
 **Phase 3 — Colab Notebooks**
 
-- Hindi finetuning (Model H): [Open in Colab](https://colab.research.google.com/drive/1eSTREIIRuSBjF6rGuqLPtDck2TTwnIjj)
-- Bhojpuri finetuning (Model L): [Open in Colab](https://colab.research.google.com/drive/1PFE8RCUJczdmJOqD6E5AKXuAsDr6JN7z)
+- Hindi finetuning (Model H): [Open in Colab](https://colab.research.google.com/drive/1HdFhQsFszEJFf5GQ2xAKvd9967k9Znxm#scrollTo=t61GRkTQ3lJQ)
+- Bhojpuri finetuning (Model L): [Open in Colab](https://colab.research.google.com/drive/1GJZ-_2RMAkvWqDB8ipYsRo6GPNyBgkRg#scrollTo=e5cb73a1)
 
 ---
 

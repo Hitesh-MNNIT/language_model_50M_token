@@ -103,8 +103,8 @@ Each checkpoint contains: `model_state_dict`, `optimizer_state_dict`, `step`, `c
 
 | Model | Notebook | Open in Colab |
 |-------|----------|---------------|
-| Model H (Hindi) | `phase3_hindi_colab.ipynb` | [Open](https://colab.research.google.com/drive/1eSTREIIRuSBjF6rGuqLPtDck2TTwnIjj) |
-| Model L (Bhojpuri) | `phase3_bhojpuri_colab.ipynb` | [Open](https://colab.research.google.com/drive/1PFE8RCUJczdmJOqD6E5AKXuAsDr6JN7z) |
+| Model H (Hindi) | `phase3_hindi_colab.ipynb` | [Open](https://colab.research.google.com/drive/1HdFhQsFszEJFf5GQ2xAKvd9967k9Znxm#scrollTo=t61GRkTQ3lJQ) |
+| Model L (Bhojpuri) | `phase3_bhojpuri_colab.ipynb` | [Open](https://colab.research.google.com/drive/1GJZ-_2RMAkvWqDB8ipYsRo6GPNyBgkRg#scrollTo=e5cb73a1) |
 
 ---
 
