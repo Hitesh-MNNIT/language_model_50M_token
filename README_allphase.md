@@ -9,7 +9,20 @@ Building and Analyzing Monolingual Transformer LMs in Two Indian Languages.
 | Model H | Hindi | Devanagari | 32,000 | Higher-resource |
 | Model L | Bhojpuri | Devanagari | 16,000 | Lower-resource |
 
-**Final report:** [`report/final_report.pdf`](report/final_report.pdf) — consolidates all three phases (8 pages).
+---
+
+## Reports
+
+| Phase | Report | Format | Description |
+|-------|--------|--------|-------------|
+| All phases | [`report/final_report.pdf`](report/final_report.pdf) | PDF | **Consolidated 8-page report — submit this** |
+| All phases | [`report/final_report.tex`](report/final_report.tex) | LaTeX | Source for the PDF |
+| Phase 1 | [`report/assignment_report_v3.md`](report/assignment_report_v3.md) | Markdown | Data pipeline, tokenizer comparison, corpus stats |
+| Phase 1 (earlier drafts) | [`report/assignment_report_v2.md`](report/assignment_report_v2.md) · [`report/assignment_report.md`](report/assignment_report.md) | Markdown | Prior Phase 1 drafts |
+| Phase 2 | [`report/assignment_report_phase-2.md`](report/assignment_report_phase-2.md) | Markdown | Architecture, training curves, generation quality, attention heatmaps |
+| Phase 3 | [`report/assignment_report_phase-3.md`](report/assignment_report_phase-3.md) | Markdown | SFT results, reasoning accuracy, attention analysis, qualitative examples |
+| Phase 2 (supplementary) | [`report/phase2_cpu_report.md`](report/phase2_cpu_report.md) · [`report/phase2_qa.md`](report/phase2_qa.md) · [`report/phase2_qa_2.md`](report/phase2_qa_2.md) | Markdown | CPU profiling, Q&A notes |
+| Phase 3 (detail) | [`report/in_detail.md`](report/in_detail.md) | Markdown | Extended Phase 3 detail notes |
 
 ---
 
