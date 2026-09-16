@@ -108,6 +108,14 @@ This is the standard SFT masking (Lecture 9, option B: "every assistant turn"). 
 
 Loss drops sharply in steps 200–1000 (2.7 → 0.2), then plateaus near zero. Occasional spikes at steps 1450, 2350, 3050, 3200 are normal with cosine decay at low LR — gradient norms briefly spike before clip.
 
+> **Pretrain loss curves (Phase 2, carried forward):**
+>
+> Model H — 240K steps (LR-restart spike at ~130K):
+> ![Model H pretrain loss](phase2_loss_curve_h_240k.png)
+>
+> Model L — 240K steps:
+> ![Model L pretrain loss](phase2_loss_curve_l_240k.png)
+
 ---
 
 ## 3. Reasoning Results
@@ -134,6 +142,11 @@ Accuracy is exact-match on the output field. Pre-FT model outputs repetitive new
 | test_unseen_wording | Seen entities, unseen wording (SF3) | 0.0% | **13.7%** | 0.0% | **35.5%** |
 
 Both models learned the reasoning task from scratch (0% → 98%+). Model L outperforms Model H on all three splits, which is discussed in Section 5.
+
+> **Accuracy bar chart** (from consolidated report):
+> Model H (blue) vs Model L (green) across all three test splits. Model L leads on every split, largest gap on unseen wording (35.5% vs 13.7%).
+>
+> *(pgfplots chart in `report/final_report.pdf` §4.3)*
 
 ### 3.3 Qualitative Examples
 
@@ -229,6 +242,9 @@ Probe prompt: `"राम की उम्र 72 साल है। श्य�
 - Middle layers (L02–L03): L02H5 sharpened most (−0.43) — possible entity-extraction head
 - Late layers (L04–L06): L04H1 diffused most (+0.43) — previously sharp head becomes broader after finetuning, possibly redistributing attention over the full reasoning chain
 
+> **Model H pretrain attention entropy heatmap** (darker = sharper, from Phase 2):
+> ![Model H entropy](phase2_attn_entropy_h_240k.png)
+
 ### 4.3 Mean Attention Distance Table — Model H (Hindi)
 
 | Layer | Pre Distance | FT Distance | Delta |
@@ -249,7 +265,92 @@ Probe prompt: `"राम की उम्र 72 साल है। श्य�
 - L05 similarly narrows (−0.68). This suggests finetuning on short structured prompts (T=22) trained the model to focus on nearby tokens — the entities in a T1 prompt are separated by only 3–5 tokens
 - Early layers (L00–L01) are almost unchanged (<0.07), confirming pretraining representations are preserved
 
-### 4.4 Discussion
+> **Model H pretrain attention distance** (local→global gradient with depth):
+> ![Model H distance](phase2_attn_distance_h_240k.png)
+>
+> **Model L pretrain attention distance:**
+> ![Model L distance](phase2_attn_distance_l.png)
+
+### 4.4 Attention Heatmaps — Model H (Hindi) — Pre vs Post-FT
+
+Each image shows all 6 heads for one layer. Left column = pretrained; right column = finetuned. Probe: T1 question, 22 tokens.
+
+**Layer 0** — early layer, broad context. Barely changes after FT.
+
+![H layer 0](attention/hindi/attn_layer_00.png)
+
+**Layer 1**
+
+![H layer 1](attention/hindi/attn_layer_01.png)
+
+**Layer 2** — L02H5 sharpens most (entropy −0.43 nats after FT → entity extraction)
+
+![H layer 2](attention/hindi/attn_layer_02.png)
+
+**Layer 3** — L03H0 was already very sharp (entropy 0.07 pre-FT); diffuses slightly after FT
+
+![H layer 3](attention/hindi/attn_layer_03.png)
+
+**Layer 4** — L04H1 diffuses most (+0.43 nats); largest distance drop (−1.09 tokens)
+
+![H layer 4](attention/hindi/attn_layer_04.png)
+
+**Layer 5** — distance narrows −0.68 tokens
+
+![H layer 5](attention/hindi/attn_layer_05.png)
+
+**Layer 6** — final layer
+
+![H layer 6](attention/hindi/attn_layer_06.png)
+
+### 4.5 Attention Heatmaps — Model L (Bhojpuri) — Pre vs Post-FT
+
+Probe: Bhojpuri T1 question, 22 tokens. Model L has 10 layers.
+
+**Layer 0** — early, broad context. Preserved after FT.
+
+![L layer 0](attention/bhojpuri/attn_layer_00.png)
+
+**Layer 1**
+
+![L layer 1](attention/bhojpuri/attn_layer_01.png)
+
+**Layer 2**
+
+![L layer 2](attention/bhojpuri/attn_layer_02.png)
+
+**Layer 3**
+
+![L layer 3](attention/bhojpuri/attn_layer_03.png)
+
+**Layer 4** — mid-depth, sharpens locally after FT
+
+![L layer 4](attention/bhojpuri/attn_layer_04.png)
+
+**Layer 5** — L05H1 was the sharpest pretrained head (entropy 0.060)
+
+![L layer 5](attention/bhojpuri/attn_layer_05.png)
+
+**Layer 6**
+
+![L layer 6](attention/bhojpuri/attn_layer_06.png)
+
+**Layer 7**
+
+![L layer 7](attention/bhojpuri/attn_layer_07.png)
+
+**Layer 8**
+
+![L layer 8](attention/bhojpuri/attn_layer_08.png)
+
+**Layer 9** — final layer, long-range content lookup head
+
+![L layer 9](attention/bhojpuri/attn_layer_09.png)
+
+> **Model L pretrain entropy heatmap** (per layer × head, 10 layers × 6 heads):
+> ![Model L entropy](phase2_attn_entropy_l.png)
+
+### 4.6 Discussion
 
 **Finetuning sharpens middle layers, diffuses some late-layer heads:**
 L02H5 sharpened by −0.43 nats, suggesting it became a focused entity-extraction head on the reasoning prompt. In contrast, L04H1 diffused by +0.43 — a previously specialised pretraining head became broader, possibly repurposed to distribute contextual signal across the full input.
@@ -329,27 +430,27 @@ Three factors explain why the lower-resource model generalises better on reasoni
 | Model L pretrained (240K steps) | `checkpoints/model_l/ckpt_step_0240000.pt` |
 | Model H finetuned (final, 4000 steps) | `checkpoints/model_h_ft/ft_final.pt` |
 | Model L finetuned (final, 4000 steps) | `checkpoints/model_l_ft/ft_final.pt` |
-| Hindi reasoning data | `hindi/data/reasoning/{train,val,test_seen,test_unseen_ent,test_unseen_wording}.jsonl` |
-| Bhojpuri reasoning data | `bhojpuri/data/reasoning/` (same structure) |
-| Hindi eval results (JSON) | `checkpoints/model_h_ft/eval_results.json` |
-| Bhojpuri eval results (JSON) | `checkpoints/model_l_ft/eval_results.json` |
-| Hindi attention plots | `report/attention/hindi/attn_layer_00.png` … `attn_layer_06.png` |
-| Hindi entropy CSV | `report/attention/hindi/attention_entropy.csv` |
-| Hindi distance CSV | `report/attention/hindi/attention_distance.csv` |
-| Phase 3 Hindi Colab notebook | `phase3_hindi_colab.ipynb` |
-| Phase 3 Bhojpuri Colab notebook | `phase3_bhojpuri_colab.ipynb` |
+| Hindi reasoning data | [`hindi/data/reasoning/train.jsonl`](../hindi/data/reasoning/train.jsonl) · [`val.jsonl`](../hindi/data/reasoning/val.jsonl) · [`test_seen.jsonl`](../hindi/data/reasoning/test_seen.jsonl) · [`test_unseen_ent.jsonl`](../hindi/data/reasoning/test_unseen_ent.jsonl) · [`test_unseen_wording.jsonl`](../hindi/data/reasoning/test_unseen_wording.jsonl) |
+| Bhojpuri reasoning data | [`bhojpuri/data/reasoning/train.jsonl`](../bhojpuri/data/reasoning/train.jsonl) · [`val.jsonl`](../bhojpuri/data/reasoning/val.jsonl) · [`test_seen.jsonl`](../bhojpuri/data/reasoning/test_seen.jsonl) · [`test_unseen_ent.jsonl`](../bhojpuri/data/reasoning/test_unseen_ent.jsonl) · [`test_unseen_wording.jsonl`](../bhojpuri/data/reasoning/test_unseen_wording.jsonl) |
+| Hindi eval results (JSON) | [`checkpoints/model_h_ft/eval_results.json`](../checkpoints/model_h_ft/eval_results.json) |
+| Bhojpuri eval results (JSON) | [`checkpoints/model_l_ft/eval_results.json`](../checkpoints/model_l_ft/eval_results.json) |
+| Hindi attention plots | [`attn_layer_00.png`](attention/hindi/attn_layer_00.png) · [`01`](attention/hindi/attn_layer_01.png) · [`02`](attention/hindi/attn_layer_02.png) · [`03`](attention/hindi/attn_layer_03.png) · [`04`](attention/hindi/attn_layer_04.png) · [`05`](attention/hindi/attn_layer_05.png) · [`06`](attention/hindi/attn_layer_06.png) |
+| Hindi entropy CSV | [`report/attention/hindi/attention_entropy.csv`](attention/hindi/attention_entropy.csv) |
+| Hindi distance CSV | [`report/attention/hindi/attention_distance.csv`](attention/hindi/attention_distance.csv) |
+| Phase 3 Hindi Colab notebook | [`phase3_hindi_colab.ipynb`](../phase3_hindi_colab.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1HdFhQsFszEJFf5GQ2xAKvd9967k9Znxm#scrollTo=t61GRkTQ3lJQ) |
+| Phase 3 Bhojpuri Colab notebook | [`phase3_bhojpuri_colab.ipynb`](../phase3_bhojpuri_colab.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1GJZ-_2RMAkvWqDB8ipYsRo6GPNyBgkRg#scrollTo=e5cb73a1) |
 
 **Scripts (deliverable 1):**
 
 | Script | Purpose |
 |--------|---------|
-| `scripts/generate_reasoning_hindi.py` | Generate Hindi reasoning JSONL dataset |
-| `scripts/generate_reasoning_bhojpuri.py` | Generate Bhojpuri reasoning JSONL dataset |
-| `scripts/finetune.py` | SFT training loop with masked-input loss, checkpointing, resume |
-| `scripts/evaluate_reasoning.py` | PPL + exact-match accuracy on all 3 test splits |
-| `scripts/attention_compare.py` | Attention heatmaps, entropy, distance for pre vs. ft model |
-| `configs/finetune_h.yaml` | Hindi finetuning config (lr, steps, paths) |
-| `configs/finetune_l.yaml` | Bhojpuri finetuning config |
+| [`scripts/generate_reasoning_hindi.py`](../scripts/generate_reasoning_hindi.py) | Generate Hindi reasoning JSONL dataset |
+| [`scripts/generate_reasoning_bhojpuri.py`](../scripts/generate_reasoning_bhojpuri.py) | Generate Bhojpuri reasoning JSONL dataset |
+| [`scripts/finetune.py`](../scripts/finetune.py) | SFT training loop with masked-input loss, checkpointing, resume |
+| [`scripts/evaluate_reasoning.py`](../scripts/evaluate_reasoning.py) | PPL + exact-match accuracy on all 3 test splits |
+| [`scripts/attention_compare.py`](../scripts/attention_compare.py) | Attention heatmaps, entropy, distance for pre vs. ft model |
+| [`configs/finetune_h.yaml`](../configs/finetune_h.yaml) | Hindi finetuning config (lr, steps, paths) |
+| [`configs/finetune_l.yaml`](../configs/finetune_l.yaml) | Bhojpuri finetuning config |
 
 ---
 
