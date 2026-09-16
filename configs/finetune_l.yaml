@@ -1,0 +1,28 @@
+# Finetune config — Model L (Bhojpuri)
+language: bhojpuri
+vocab_size: 16000
+d_model: 384
+n_layers: 10
+n_heads: 6
+d_ff: 1536
+max_seq_len: 256
+dropout: 0.1
+
+pretrained_ckpt: /content/drive/MyDrive/lma-project/checkpoints/model_l/ckpt_step_0240000.pt
+tokenizer_path: /content/drive/MyDrive/lma-project/bhojpuri/tokenizer/sp_bpe/tokenizer_bhojpuri.model
+train_data:  /content/drive/MyDrive/lma-project/bhojpuri/data/reasoning/train.jsonl
+val_data:    /content/drive/MyDrive/lma-project/bhojpuri/data/reasoning/val.jsonl
+test_seen:              /content/drive/MyDrive/lma-project/bhojpuri/data/reasoning/test_seen.jsonl
+test_unseen_ent:        /content/drive/MyDrive/lma-project/bhojpuri/data/reasoning/test_unseen_ent.jsonl
+test_unseen_wording:    /content/drive/MyDrive/lma-project/bhojpuri/data/reasoning/test_unseen_wording.jsonl
+checkpoint_dir: /content/drive/MyDrive/lma-project/checkpoints/model_l_ft
+
+batch_size: 16
+max_steps: 4000
+warmup_steps: 100
+lr: 5.0e-6
+weight_decay: 0.01
+grad_clip: 1.0
+log_every: 50
+val_every: 200
+save_every: 500
