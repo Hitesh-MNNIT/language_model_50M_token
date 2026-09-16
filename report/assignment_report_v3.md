@@ -1,6 +1,6 @@
 # Phase 1 Assignment Report — v3
 **Course:** Language Models and Agents — Monsoon 2026  
-**Author:** Khitesh  
+**Author:** Hitesh Kumar (hitesh.k@research.iiit.ac.in)  
 **Date:** August 2026  
 **Branch:** phase-1
 

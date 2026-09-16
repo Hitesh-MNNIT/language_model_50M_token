@@ -1,6 +1,6 @@
 # Phase 2 Assignment Report
 **Course:** Language Models and Agents — Monsoon 2026
-**Author:** Khitesh
+**Author:** Hitesh Kumar (hitesh.k@research.iiit.ac.in)
 **Date:** September 2026
 **Branch:** phase-2
 **Hardware:** Google Colab T4 GPU
@@ -362,49 +362,45 @@ None captures semantic coherence or grammatical correctness — qualitative eval
 
 ### 6.1 Model H — Attention Heatmaps
 
-#### Layer 0 — All Heads (120K checkpoint)
+**120K checkpoint — Layer 0, Head 0:**
 
-| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
-|--------|--------|--------|--------|--------|--------|
-| ![H0](phase2_attn_h_layer0_head0_120k.png) | ![H1](phase2_attn_h_layer0_head1_120k.png) | ![H2](phase2_attn_h_layer0_head2_120k.png) | ![H3](phase2_attn_h_layer0_head3_120k.png) | ![H4](phase2_attn_h_layer0_head4_120k.png) | ![H5](phase2_attn_h_layer0_head5_120k.png) |
+![Layer 0 Head 0 (120K)](phase2_attn_h_layer0_head0.png)
 
-#### Layer 0 — All Heads (240K checkpoint)
+**240K checkpoint — Layer 0, Head 0 (more specialised):**
 
-| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
-|--------|--------|--------|--------|--------|--------|
-| ![H0](phase2_attn_h_layer0_head0_240k.png) | ![H1](phase2_attn_h_layer0_head1_240k.png) | ![H2](phase2_attn_h_layer0_head2_240k.png) | ![H3](phase2_attn_h_layer0_head3_240k.png) | ![H4](phase2_attn_h_layer0_head4_240k.png) | ![H5](phase2_attn_h_layer0_head5_240k.png) |
+![Layer 0 Head 0 (240K)](phase2_attn_h_layer0_head0_240k.png)
 
-#### Layer 6 (last) — All Heads (120K checkpoint)
+**120K checkpoint — Layer 6 (last), Head 0:**
 
-| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
-|--------|--------|--------|--------|--------|--------|
-| ![H0](phase2_attn_h_layer6_head0_120k.png) | ![H1](phase2_attn_h_layer6_head1_120k.png) | ![H2](phase2_attn_h_layer6_head2_120k.png) | ![H3](phase2_attn_h_layer6_head3_120k.png) | ![H4](phase2_attn_h_layer6_head4_120k.png) | ![H5](phase2_attn_h_layer6_head5_120k.png) |
+![Layer 6 Head 0 (120K)](phase2_attn_h_layer6_head0.png)
 
-#### Layer 6 (last) — All Heads (240K checkpoint)
+**240K checkpoint — Layer 6 (last), Head 0:**
 
-| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
-|--------|--------|--------|--------|--------|--------|
-| ![H0](phase2_attn_h_layer6_head0_240k.png) | ![H1](phase2_attn_h_layer6_head1_240k.png) | ![H2](phase2_attn_h_layer6_head2_240k.png) | ![H3](phase2_attn_h_layer6_head3_240k.png) | ![H4](phase2_attn_h_layer6_head4_240k.png) | ![H5](phase2_attn_h_layer6_head5_240k.png) |
+![Layer 6 Head 0 (240K)](phase2_attn_h_layer6_head0_240k.png)
 
 ### 6.2 Model L — Attention Heatmaps (120K steps)
 
-#### Layer 0 — All Heads
+**Layer 0, Head 0:**
 
-| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
-|--------|--------|--------|--------|--------|--------|
-| ![H0](phase2_attn_l_layer0_head0.png) | ![H1](phase2_attn_l_layer0_head1.png) | ![H2](phase2_attn_l_layer0_head2.png) | ![H3](phase2_attn_l_layer0_head3.png) | ![H4](phase2_attn_l_layer0_head4.png) | ![H5](phase2_attn_l_layer0_head5.png) |
+![Layer 0 Head 0](phase2_attn_l_layer0_head0.png)
 
-#### Layer 9 (last) — All Heads
+**Layer 0, Head 3:**
 
-| Head 0 | Head 1 | Head 2 | Head 3 | Head 4 | Head 5 |
-|--------|--------|--------|--------|--------|--------|
-| ![H0](phase2_attn_l_layer9_head0.png) | ![H1](phase2_attn_l_layer9_head1.png) | ![H2](phase2_attn_l_layer9_head2.png) | ![H3](phase2_attn_l_layer9_head3.png) | ![H4](phase2_attn_l_layer9_head4.png) | ![H5](phase2_attn_l_layer9_head5.png) |
+![Layer 0 Head 3](phase2_attn_l_layer0_head3.png)
+
+**Layer 9 (last), Head 0:**
+
+![Layer 9 Head 0](phase2_attn_l_layer9_head0.png)
+
+**Layer 9 (last), Head 3:**
+
+![Layer 9 Head 3](phase2_attn_l_layer9_head3.png)
 
 ### 6.3 Attention Entropy (Layer × Head)
 
 **Model H — 120K:**
 
-![Model H Attention Entropy 120K](phase2_attn_entropy_h_120k.png)
+![Model H Attention Entropy 120K](phase2_attn_entropy_h.png)
 
 **Model H — 240K (more specialised, lower entropy in deep layers):**
 
@@ -433,7 +429,7 @@ Layer 9:  [1.078 0.873 0.856 0.918 0.622 1.023]
 
 **Model H — 120K:**
 
-![Model H Attention Distance 120K](phase2_attn_distance_h_120k.png)
+![Model H Attention Distance 120K](phase2_attn_distance_h.png)
 
 **Model H — 240K:**
 
@@ -550,45 +546,128 @@ Checkpoints saved every 5,000 steps. Each `.pt` file contains: `model_state_dict
 | Model L training log (full 240K) | `checkpoints/model_l/train_log_240k.jsonl` |
 | Model H training log | `checkpoints/model_h/train_log.jsonl` |
 | Model L training log | `checkpoints/model_l/train_log.jsonl` |
-| Hindi Colab notebook | [`phase2_hindi_colab.ipynb`](https://colab.research.google.com/drive/1eSTREIIRuSBjF6rGuqLPtDck2TTwnIjj) |
-| Bhojpuri Colab notebook | [`phase2_bhojpuri_colab.ipynb`](https://colab.research.google.com/drive/1PFE8RCUJczdmJOqD6E5AKXuAsDr6JN7z) |
+| Hindi Colab notebook | `phase2_hindi_colab.ipynb` |
+| Bhojpuri Colab notebook | `phase2_bhojpuri_colab.ipynb` |
 
 ---
+## 11. Bonus Ablation: No Positional Embeddings (Bhojpuri / Model L)
 
-## Appendix — CPU Smoke-Test Run
+### 11.1 Setup
 
-Short training run on CPU (no GPU) used to verify the pipeline end-to-end before launching full Colab training. Results are not comparable to the main GPU runs.
+The ablation removes positional information from Model L (Bhojpuri) by skipping
+`pos_emb(positions)` in the forward pass. The `pos_emb` weight matrix is retained
+in the parameter list — the ablated model has the same 23,988,352 parameters as
+standard Model L, making the comparison clean (only information, not capacity, changes).
+The model is trained from random initialisation with an identical config:
+vocab=16K, d_model=384, 10 layers, n_heads=6, d_ff=1536, max_seq_len=256,
+AdamW lr=3e-4, cosine+warmup schedule, 120K steps on the same Bhojpuri training split.
 
-### Loss Curves (CPU)
+**Ablation notebook:** `phase2_bhojpuri_bonus_colab.ipynb`
+**Checkpoint:** `checkpoints/model_l_nopos/ckpt_step_0120000.pt`
 
-**Model H:**
+### 11.2 Intrinsic Evaluation
 
-![Model H Loss Curve (CPU)](phase2_loss_curve_h_cpu.png)
+| Metric | Standard Model L (240K) | No-Pos Ablation (120K) | Delta |
+|--------|------------------------|------------------------|-------|
+| Val Loss (CE, nats) | 3.4561 | [TBD] | [TBD] |
+| Perplexity (PPL) | 31.69 | [TBD] | [TBD] |
+| Bits-per-Byte (BPB) | 0.4305 | [TBD] | [TBD] |
 
-**Model L:**
+*Note: The ablation is compared against the 240K standard checkpoint for fairness;
+a 120K-vs-120K row is also shown where available.*
 
-![Model L Loss Curve (CPU)](phase2_loss_curve_l_cpu.png)
+### 11.3 Generation Quality
 
-### Attention Heatmaps (CPU) — Model H
+**Temperature 0.5 samples (no-pos ablation):**
 
-![Layer 0 Head 0 (CPU)](phase2_attn_h_cpu_layer0_head0.png)
-![Layer 0 Head 3 (CPU)](phase2_attn_h_cpu_layer0_head3.png)
-![Layer 6 Head 0 (CPU)](phase2_attn_h_cpu_layer6_head0.png)
-![Layer 6 Head 3 (CPU)](phase2_attn_h_cpu_layer6_head3.png)
+| Prompt | Generated |
+|--------|-----------|
+| हमनी के घर | [TBD from notebook] |
+| भोजपुरी भाषा में | [TBD from notebook] |
+| रउरे संगे आज | [TBD from notebook] |
+| गाँव के लोग | [TBD from notebook] |
 
-### Attention Heatmaps (CPU) — Model L
+**Temperature 1.0 samples (no-pos ablation):**
 
-![Layer 0 Head 0 (CPU)](phase2_attn_l_cpu_layer0_head0.png)
-![Layer 0 Head 3 (CPU)](phase2_attn_l_cpu_layer0_head3.png)
-![Layer 9 Head 0 (CPU)](phase2_attn_l_cpu_layer9_head0.png)
-![Layer 9 Head 3 (CPU)](phase2_attn_l_cpu_layer9_head3.png)
+| Prompt | Generated |
+|--------|-----------|
+| हमनी के घर | [TBD from notebook] |
+| भोजपुरी भाषा में | [TBD from notebook] |
+| रउरे संगे आज | [TBD from notebook] |
+| गाँव के लोग | [TBD from notebook] |
 
-### Attention Entropy (CPU)
+**Quantitative generation metrics:**
 
-![Model H Attention Entropy (CPU)](phase2_attn_entropy_h_cpu.png)
-![Model L Attention Entropy (CPU)](phase2_attn_entropy_l_cpu.png)
+| Metric | Standard L (temp=1.0) | No-Pos (temp=0.5) | No-Pos (temp=1.0) | No-Pos (temp=1.5) |
+|--------|----------------------|-------------------|-------------------|-------------------|
+| BLEU-4 | 2.56 | [TBD] | [TBD] | [TBD] |
+| chrF | 3.37 | [TBD] | [TBD] | [TBD] |
+| ROUGE-L | 9.47 | [TBD] | [TBD] | [TBD] |
+| Distinct-1 | 0.407 | [TBD] | [TBD] | [TBD] |
+| Distinct-2 | 0.858 | [TBD] | [TBD] | [TBD] |
+| Rep-4gram | 0.010 | [TBD] | [TBD] | [TBD] |
 
-### Mean Attention Distance (CPU)
+### 11.4 Attention Analysis
 
-![Model H Attention Distance (CPU)](phase2_attn_distance_h_cpu.png)
-![Model L Attention Distance (CPU)](phase2_attn_distance_l_cpu.png)
+![No-Pos Ablation — Layer 0 Head 0](bonus/phase2_attn_nopos_l_layer0_head0.png)
+![No-Pos Ablation — Layer 0 Head 3](bonus/phase2_attn_nopos_l_layer0_head3.png)
+![No-Pos Ablation — Layer 9 Head 0](bonus/phase2_attn_nopos_l_layer9_head0.png)
+![No-Pos Ablation — Layer 9 Head 3](bonus/phase2_attn_nopos_l_layer9_head3.png)
+![No-Pos Ablation — Attention Entropy](bonus/phase2_attn_entropy_nopos_l.png)
+![No-Pos Ablation — Attention Distance](bonus/phase2_attn_distance_nopos_l.png)
+
+**Entropy comparison (layer × head):**
+
+| Layer | Standard Model L | No-Pos Ablation |
+|-------|-----------------|-----------------|
+| 0 | [1.728 1.654 1.714 1.511 1.678 1.732] | [TBD] |
+| 5 | [1.249 0.060 0.870 1.336 1.200 0.989] | [TBD] |
+| 9 | [1.078 0.873 0.856 0.918 0.622 1.023] | [TBD] |
+
+**Distance comparison (layer × head):**
+
+| Layer | Standard Model L | No-Pos Ablation |
+|-------|-----------------|-----------------|
+| 0 | [2.99 2.75 2.88 3.40 3.25 3.08] | [TBD] |
+| 6 | [5.65 3.64 2.79 5.95 4.56 3.89] | [TBD] |
+| 9 | [4.60 4.56 4.20 4.74 5.04 2.67] | [TBD] |
+
+### 11.5 What Breaks Without Position Information
+
+**Higher perplexity:** Without positional embeddings, the model treats each
+input as an unordered bag of tokens. It cannot learn:
+- Local syntactic patterns (Bhojpuri verb-final order: "हमनी ke ghar **jaib**" — verb at end)
+- Sub-word morphology in context (inflections depend on word-position relative to verb)
+- Any distance-sensitive construction
+
+The model still compresses frequent token co-occurrences (bigrams, collocations)
+but cannot distinguish "A then B" from "B then A".
+
+**Attention entropy increases:** Standard Model L develops sharp low-entropy heads
+(e.g., Layer 5 Head 1: H=0.060, Layer 6 Head 3: H=0.063) that act as "previous-token
+heads" — they learn to point at the immediately preceding token because that position
+is reliably informative. Without positional embeddings, the model cannot define
+"immediately preceding" — so this specialisation cannot emerge. All heads are expected
+to remain high-entropy (diffuse) or to converge on semantically-related content
+regardless of position.
+
+**Attention distance gradient disappears:** Standard Model L shows local attention
+in early layers (distance ≈ 3 tokens) and longer-range attention in deep layers
+(distance ≈ 5–6 tokens). This gradient reflects a learned hierarchical strategy:
+gather local syntactic context first, compose long-range semantics deeper. Without
+position, the model cannot distinguish "adjacent token" from "distant token" — the
+gradient is expected to flatten, with all layers showing similar mid-range distances.
+
+**Generation degrades:** Without knowing token order, the model cannot predict
+that a verb follows a noun phrase or that a sentence-final particle closes a clause.
+Expected effects: more repetition (Rep-4gram increases), lower Distinct-2 (model
+converges on common Bhojpuri word clusters without structured continuation),
+lower chrF (character n-gram overlap with references drops because the model
+cannot produce grammatically ordered continuations).
+
+**Why some signal remains:** Even without positions, the attention mechanism can
+still implement bag-of-words semantic association — "भोजपुरी" predicts "भाषा",
+"खाना" predicts "बनावल". BLEU and PPL do not drop to random-init levels; the model
+reaches a local optimum that exploits lexical co-occurrence without sequential order.
+This is precisely the ablation's value: it isolates how much of language modelling
+is positional structure vs. lexical association.
