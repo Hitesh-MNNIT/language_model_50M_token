@@ -2,7 +2,7 @@
 
 **Language Models and Agents — Monsoon 2026**  
 **Branch:** `phase-3` | **Deadline:** 16 Sep 2026  
-**Author:** Khitesh
+**Author:** Hitesh Kumar (hitesh.k@research.iiit.ac.in)
 
 ---
 
